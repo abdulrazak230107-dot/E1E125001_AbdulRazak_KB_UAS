@@ -34,21 +34,7 @@ st.markdown("""
     .hero-subtitle {
         font-size: 0.98rem;
         color: #E2E8F0;
-        margin-bottom: 1rem;
-    }
-    .badge-row {
-        display: flex;
-        flex-wrap: wrap;
-        gap: 0.5rem;
-    }
-    .hero-badge {
-        background: rgba(255, 255, 255, 0.14);
-        border: 1px solid rgba(255, 255, 255, 0.25);
-        padding: 0.25rem 0.75rem;
-        border-radius: 999px;
-        font-size: 0.8rem;
-        font-weight: 600;
-        color: #F8FAFC;
+        margin-bottom: 0;
     }
     .status-banner {
         padding: 1.25rem 1.5rem;
@@ -167,12 +153,6 @@ st.markdown("""
 <div class="hero-box">
     <div class="hero-title">Sistem Skrining Dini Risiko Gangguan Tidur Mahasiswa UHO</div>
     <div class="hero-subtitle">Arsitektur Hibrida Machine Learning dan Penalaran Forward Chaining - Certainty Factor</div>
-    <div class="badge-row">
-        <span class="hero-badge">Abdul Razak (E1E125001)</span>
-        <span class="hero-badge">Teknik Informatika UHO</span>
-        <span class="hero-badge">500 Sampel (146 Primer UHO)</span>
-        <span class="hero-badge">Anonim & Patuh UU PDP</span>
-    </div>
 </div>
 """, unsafe_allow_html=True)
 
