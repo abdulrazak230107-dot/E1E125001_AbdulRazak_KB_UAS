@@ -93,409 +93,409 @@ RESP-091,Fakultas Lainnya,Semester 1,Laki-laki,6.8,3,4,30,3.0,2,1,1,0,1,1,Risiko
 RESP-092,Fakultas Kedokteran,Semester 3,Perempuan,4.0,3,3,15,4.0,0,3,1,2,3,0,Risiko Tinggi
 RESP-093,Fakultas Lainnya,Semester 3,Perempuan,5.0,2,4,0,1.0,1,3,3,3,2,3,Risiko Tinggi
 RESP-094,Fakultas Lainnya,Semester 3,Perempuan,8.0,4,4,15,3.0,0,3,3,1,1,0,Risiko Rendah
-RESP-095,Fakultas MIPA,Semester 3,Perempuan,5.2,2,2,15,2.0,1,0,2,0,3,1,Risiko Sedang
-RESP-096,Fakultas Teknik,Semester 1,Laki-laki,6.8,3,2,45,4.0,1,1,1,0,0,0,Risiko Rendah
-RESP-097,Fakultas MIPA,Semester 3,Perempuan,4.2,3,3,30,2.0,1,1,0,1,1,2,Risiko Sedang
-RESP-098,Fakultas Teknik,Semester 3,Perempuan,5.7,3,5,15,3.0,1,3,2,3,1,3,Risiko Tinggi
-RESP-099,Fakultas Teknik,Semester 3,Perempuan,6.3,3,2,15,2.0,2,2,2,1,1,1,Risiko Rendah
-RESP-100,Fakultas MIPA,Semester 3,Laki-laki,7.8,4,3,60,3.0,2,0,3,0,3,0,Risiko Rendah
-RESP-101,Fakultas Kedokteran,Semester 5,Laki-laki,4.5,5,5,15,1.0,1,3,1,1,1,2,Risiko Sedang
-RESP-102,Fakultas MIPA,Semester 3,Perempuan,5.4,3,5,0,3.0,1,3,3,3,3,0,Risiko Tinggi
-RESP-103,Fakultas Kedokteran,Semester 5,Perempuan,5.9,2,5,15,2.0,1,3,2,2,2,1,Risiko Tinggi
-RESP-104,Fakultas Kedokteran,Semester 5,Perempuan,5.1,3,3,15,3.0,0,3,2,2,0,3,Risiko Sedang
-RESP-105,Fakultas Lainnya,Semester 3,Perempuan,6.1,3,2,15,4.0,1,1,1,1,2,0,Risiko Rendah
-RESP-106,Fakultas Kedokteran,Semester 5,Laki-laki,4.5,3,4,15,1.0,1,3,1,0,3,2,Risiko Tinggi
-RESP-107,Fakultas Kedokteran,Semester 5,Perempuan,5.4,2,3,15,4.0,2,3,2,3,0,3,Risiko Tinggi
-RESP-108,Fakultas Teknik,Semester 1,Perempuan,4.6,1,4,45,2.0,3,1,2,2,2,3,Risiko Tinggi
-RESP-109,Fakultas Kedokteran,Semester 5,Laki-laki,3.5,2,4,15,4.0,2,2,3,3,3,2,Risiko Tinggi
-RESP-110,Fakultas Kedokteran,Semester 5,Laki-laki,3.8,2,5,0,4.0,1,2,3,3,3,3,Risiko Tinggi
-RESP-111,Fakultas Teknik,Semester 1,Laki-laki,6.0,3,2,0,0.5,0,1,1,1,0,0,Risiko Rendah
-RESP-112,Fakultas MIPA,Semester 3,Perempuan,3.9,3,3,30,2.0,1,0,1,2,1,1,Risiko Sedang
-RESP-113,Fakultas Ekonomi dan Bisnis,Semester 3,Laki-laki,7.3,4,4,15,3.0,0,2,1,1,1,0,Risiko Rendah
-RESP-114,Fakultas Teknik,Semester 1,Laki-laki,6.5,3,2,15,1.0,1,2,1,1,2,1,Risiko Rendah
-RESP-115,Fakultas Keguruan dan Ilmu Pendidikan,Semester 1,Perempuan,5.7,1,3,15,4.0,1,1,1,2,1,0,Risiko Sedang
-RESP-116,Fakultas MIPA,Semester 3,Perempuan,4.1,1,4,0,4.0,2,2,2,1,3,2,Risiko Tinggi
-RESP-117,Fakultas Ekonomi dan Bisnis,Semester 3,Perempuan,5.1,3,4,0,4.0,0,2,1,3,1,0,Risiko Tinggi
-RESP-118,Fakultas Teknik,Semester 1,Perempuan,3.4,2,4,15,0.5,1,2,2,1,3,1,Risiko Tinggi
-RESP-119,Fakultas Teknik,Semester 3,Perempuan,4.2,1,5,30,1.0,3,1,3,0,1,2,Risiko Sedang
-RESP-120,Fakultas Teknik,Semester 1,Laki-laki,6.0,3,3,0,3.0,2,1,1,3,3,0,Risiko Tinggi
-RESP-121,Fakultas Teknik,Semester 3,Perempuan,5.7,3,4,15,1.0,1,2,3,2,1,0,Risiko Sedang
-RESP-122,Fakultas Teknik,Semester 1,Laki-laki,6.8,4,2,0,4.0,0,1,0,1,0,1,Risiko Rendah
-RESP-123,Fakultas Teknik,Semester 1,Perempuan,6.2,1,4,30,4.0,0,2,2,1,0,0,Risiko Sedang
-RESP-124,Fakultas Teknik,Semester 1,Perempuan,7.1,5,5,45,4.0,0,3,0,1,0,0,Risiko Rendah
-RESP-125,Fakultas Kedokteran,Semester 5,Perempuan,6.0,3,4,0,4.0,3,3,2,2,2,1,Risiko Sedang
-RESP-126,Fakultas Teknik,Semester 3,Perempuan,4.0,2,5,30,1.0,3,0,3,1,0,2,Risiko Sedang
-RESP-127,Fakultas Kedokteran,Semester 5,Perempuan,5.2,3,4,0,1.0,0,2,3,2,1,0,Risiko Sedang
-RESP-128,Fakultas Kedokteran,Semester 3,Perempuan,6.0,3,4,15,4.0,0,3,3,1,1,2,Risiko Sedang
-RESP-129,Fakultas Teknik,Semester 1,Perempuan,5.5,5,3,15,4.0,3,0,2,1,1,1,Risiko Rendah
-RESP-130,Fakultas Kedokteran,Semester 5,Perempuan,5.1,3,4,0,1.0,0,2,2,3,1,0,Risiko Tinggi
-RESP-131,Fakultas Keguruan dan Ilmu Pendidikan,Semester 1,Laki-laki,5.2,3,1,15,1.0,1,2,1,0,2,2,Risiko Sedang
-RESP-132,Fakultas Teknik,Semester 1,Perempuan,8.1,2,5,45,2.0,0,2,2,3,1,0,Risiko Sedang
-RESP-133,Fakultas Kedokteran,Semester 5,Laki-laki,4.0,1,4,30,3.0,1,3,0,2,0,1,Risiko Tinggi
-RESP-134,Fakultas Ekonomi dan Bisnis,Semester 3,Laki-laki,7.2,4,3,15,4.0,1,2,0,1,2,0,Risiko Rendah
-RESP-135,Fakultas Keguruan dan Ilmu Pendidikan,Semester 3,Perempuan,8.4,3,5,0,3.0,2,1,2,0,2,1,Risiko Sedang
-RESP-136,Fakultas Teknik,Semester 1,Laki-laki,4.5,3,4,15,4.0,1,3,3,3,3,3,Risiko Tinggi
-RESP-137,Fakultas Teknik,Semester 1,Perempuan,7.6,3,5,45,2.0,1,2,1,3,1,0,Risiko Sedang
-RESP-138,Fakultas Kedokteran,Semester 3,Perempuan,6.3,2,5,15,4.0,1,2,2,1,1,1,Risiko Sedang
-RESP-139,Fakultas Teknik,Semester 1,Perempuan,8.0,3,5,45,2.0,1,1,2,3,1,0,Risiko Sedang
-RESP-140,Fakultas Teknik,Semester 1,Laki-laki,6.7,3,4,30,1.0,1,2,1,1,3,2,Risiko Sedang
-RESP-141,Fakultas Teknik,Semester 1,Perempuan,8.0,3,5,45,3.0,1,3,2,3,1,0,Risiko Sedang
-RESP-142,Fakultas Teknik,Semester 3,Laki-laki,4.7,1,3,0,4.0,1,0,3,1,1,0,Risiko Sedang
-RESP-143,Fakultas Ekonomi dan Bisnis,Semester 3,Laki-laki,7.8,4,4,15,3.0,1,1,2,1,0,0,Risiko Rendah
-RESP-144,Fakultas Teknik,Semester 3,Perempuan,4.9,4,3,15,1.0,1,2,2,1,2,1,Risiko Sedang
-RESP-145,Fakultas Ekonomi dan Bisnis,Semester 3,Perempuan,6.5,3,4,15,2.0,1,1,2,2,1,1,Risiko Sedang
-RESP-146,Fakultas Teknik,Semester 1,Laki-laki,8.2,2,5,15,1.0,0,1,2,2,0,0,Risiko Sedang
-RESP-147,Fakultas Teknik,Semester 1,Laki-laki,7.4,4,5,15,1.0,0,0,0,2,2,0,Risiko Sedang
-RESP-148,Fakultas Keguruan dan Ilmu Pendidikan,Semester 1,Perempuan,7.4,4,3,15,4.0,0,2,0,1,2,0,Risiko Rendah
-RESP-149,Fakultas MIPA,Semester 3,Perempuan,5.8,3,5,0,3.0,1,3,3,3,3,0,Risiko Tinggi
-RESP-150,Fakultas Kedokteran,Semester 3,Perempuan,5.5,2,5,15,4.0,0,3,2,2,2,1,Risiko Tinggi
-RESP-151,Fakultas Kedokteran,Semester 5,Perempuan,3.6,2,2,15,4.0,0,3,3,2,3,0,Risiko Tinggi
-RESP-152,Fakultas Teknik,Semester 1,Laki-laki,7.0,4,5,0,4.0,1,2,1,1,2,1,Risiko Rendah
-RESP-153,Fakultas Kedokteran,Semester 3,Laki-laki,5.0,2,4,30,4.0,2,2,3,2,1,1,Risiko Tinggi
-RESP-154,Fakultas Lainnya,Semester 3,Perempuan,5.0,2,4,0,1.0,1,3,3,3,3,3,Risiko Tinggi
-RESP-155,Fakultas Teknik,Semester 1,Laki-laki,9.1,2,5,15,2.0,0,1,2,3,1,0,Risiko Sedang
-RESP-156,Fakultas Teknik,Semester 1,Perempuan,6.8,3,4,15,4.0,1,1,1,1,1,0,Risiko Sedang
-RESP-157,Fakultas Teknik,Semester 1,Laki-laki,4.0,3,4,15,2.0,1,1,2,2,3,1,Risiko Tinggi
-RESP-158,Fakultas Teknik,Semester 1,Laki-laki,6.9,2,4,0,4.0,0,1,0,1,2,1,Risiko Sedang
-RESP-159,Fakultas Teknik,Semester 1,Laki-laki,7.3,2,5,0,4.0,0,1,1,2,2,2,Risiko Sedang
-RESP-160,Fakultas Teknik,Semester 1,Laki-laki,5.3,1,4,0,0.5,2,1,1,2,2,0,Risiko Tinggi
-RESP-161,Fakultas Kedokteran,Semester 5,Perempuan,5.1,3,3,30,3.0,1,3,3,2,0,3,Risiko Sedang
-RESP-162,Fakultas Kedokteran,Semester 5,Laki-laki,4.2,1,4,60,0.5,1,1,1,2,2,1,Risiko Tinggi
-RESP-163,Fakultas Teknik,Semester 1,Laki-laki,4.6,2,4,30,4.0,1,3,3,3,3,3,Risiko Tinggi
-RESP-164,Fakultas Kedokteran,Semester 5,Perempuan,3.6,2,1,15,3.0,0,3,3,2,3,0,Risiko Tinggi
-RESP-165,Fakultas Teknik,Semester 1,Laki-laki,4.8,1,4,15,4.0,0,1,2,1,3,0,Risiko Tinggi
-RESP-166,Fakultas Kedokteran,Semester 3,Perempuan,4.7,3,4,60,4.0,2,3,1,2,2,0,Risiko Tinggi
-RESP-167,Fakultas Kedokteran,Semester 3,Perempuan,5.4,3,5,60,4.0,0,3,2,1,3,1,Risiko Tinggi
-RESP-168,Fakultas Teknik,Semester 1,Perempuan,3.0,1,4,30,4.0,2,1,2,0,2,3,Risiko Tinggi
-RESP-169,Fakultas Lainnya,Semester 3,Perempuan,6.4,4,2,15,4.0,1,0,1,3,2,0,Risiko Sedang
-RESP-170,Fakultas Teknik,Semester 1,Laki-laki,5.1,3,5,45,4.0,2,2,0,1,2,1,Risiko Sedang
-RESP-171,Fakultas Lainnya,Semester 3,Perempuan,8.1,4,4,15,2.0,0,3,3,1,1,1,Risiko Rendah
-RESP-172,Fakultas MIPA,Semester 3,Laki-laki,6.8,3,5,15,2.0,1,1,2,3,1,1,Risiko Sedang
-RESP-173,Fakultas Kedokteran,Semester 3,Perempuan,6.1,3,3,60,4.0,0,3,2,3,1,0,Risiko Sedang
-RESP-174,Fakultas Teknik,Semester 1,Perempuan,6.9,5,4,30,4.0,0,2,1,1,0,0,Risiko Rendah
-RESP-175,Fakultas MIPA,Semester 3,Laki-laki,6.8,4,5,15,2.0,0,0,3,3,2,1,Risiko Sedang
-RESP-176,Fakultas Ekonomi dan Bisnis,Semester 3,Laki-laki,7.2,3,3,30,4.0,1,2,1,2,0,0,Risiko Rendah
-RESP-177,Fakultas Kedokteran,Semester 1,Perempuan,6.4,2,3,30,1.0,3,3,1,3,2,0,Risiko Tinggi
-RESP-178,Fakultas Kedokteran,Semester 7,Laki-laki,5.9,1,2,45,3.0,1,2,3,2,3,2,Risiko Tinggi
-RESP-179,Fakultas Teknik,Semester 1,Laki-laki,7.3,3,2,30,3.0,1,1,1,0,0,0,Risiko Rendah
-RESP-180,Fakultas Kedokteran,Semester 3,Perempuan,3.0,1,4,0,4.0,2,3,3,3,0,3,Risiko Tinggi
-RESP-181,Fakultas Kedokteran,Semester 5,Laki-laki,3.9,2,4,15,4.0,1,2,3,2,2,3,Risiko Tinggi
-RESP-182,Fakultas Ekonomi dan Bisnis,Semester 3,Laki-laki,5.3,4,2,45,3.0,1,2,0,2,1,0,Risiko Rendah
-RESP-183,Fakultas Keguruan dan Ilmu Pendidikan,Semester 1,Laki-laki,5.3,3,2,30,2.0,3,3,1,1,2,3,Risiko Sedang
-RESP-184,Fakultas MIPA,Semester 3,Perempuan,3.4,3,4,45,3.0,1,2,1,1,1,0,Risiko Sedang
-RESP-185,Fakultas Kedokteran,Semester 5,Perempuan,3.0,2,2,15,4.0,0,2,3,1,3,0,Risiko Sedang
-RESP-186,Fakultas Teknik,Semester 1,Perempuan,7.9,3,5,30,2.0,1,2,3,3,1,0,Risiko Sedang
-RESP-187,Fakultas Kedokteran,Semester 3,Perempuan,5.4,3,5,0,4.0,1,3,0,1,2,1,Risiko Sedang
-RESP-188,Fakultas Teknik,Semester 1,Laki-laki,4.5,2,4,30,4.0,1,3,2,3,3,2,Risiko Tinggi
-RESP-189,Fakultas Teknik,Semester 1,Laki-laki,5.2,2,4,30,4.0,0,3,3,3,3,3,Risiko Tinggi
-RESP-190,Fakultas Kedokteran,Semester 5,Laki-laki,3.5,2,4,30,4.0,1,2,3,3,3,3,Risiko Tinggi
-RESP-191,Fakultas Lainnya,Semester 3,Perempuan,6.0,4,4,45,3.0,0,0,2,3,1,0,Risiko Sedang
-RESP-192,Fakultas Teknik,Semester 3,Perempuan,5.8,3,3,15,2.0,1,1,2,1,1,1,Risiko Sedang
-RESP-193,Fakultas Ekonomi dan Bisnis,Semester 3,Laki-laki,7.8,4,3,15,4.0,1,2,2,1,1,0,Risiko Rendah
-RESP-194,Fakultas Teknik,Semester 1,Laki-laki,4.2,2,5,0,4.0,0,1,2,1,2,0,Risiko Tinggi
-RESP-195,Fakultas MIPA,Semester 3,Perempuan,4.0,3,3,30,2.0,0,1,1,2,2,1,Risiko Sedang
-RESP-196,Fakultas Lainnya,Semester 3,Perempuan,7.9,3,4,30,4.0,0,3,3,1,1,1,Risiko Rendah
-RESP-197,Fakultas Teknik,Semester 1,Laki-laki,6.8,4,2,30,1.0,1,2,1,1,1,1,Risiko Rendah
-RESP-198,Fakultas Lainnya,Semester 3,Perempuan,6.0,3,2,15,4.0,1,0,1,2,1,0,Risiko Rendah
-RESP-199,Fakultas Kedokteran,Semester 5,Laki-laki,3.9,1,4,45,0.5,1,2,1,1,2,1,Risiko Tinggi
-RESP-200,Fakultas Kedokteran,Semester 3,Perempuan,3.0,2,3,0,4.0,0,2,2,3,3,0,Risiko Tinggi
-RESP-201,Fakultas Keguruan dan Ilmu Pendidikan,Semester 3,Perempuan,6.4,2,4,15,1.0,1,1,0,1,2,1,Risiko Sedang
-RESP-202,Fakultas Teknik,Semester 3,Perempuan,4.1,1,4,30,0.5,3,0,3,1,1,2,Risiko Sedang
-RESP-203,Fakultas Teknik,Semester 1,Laki-laki,6.0,1,3,0,0.5,1,1,2,2,2,0,Risiko Sedang
-RESP-204,Fakultas Lainnya,Semester 3,Perempuan,5.9,3,2,15,4.0,0,1,1,2,1,1,Risiko Sedang
-RESP-205,Fakultas Teknik,Semester 1,Perempuan,6.2,1,5,45,4.0,0,2,2,0,0,0,Risiko Sedang
-RESP-206,Fakultas Keguruan dan Ilmu Pendidikan,Semester 1,Laki-laki,6.0,3,2,30,1.0,2,2,1,2,1,2,Risiko Rendah
-RESP-207,Fakultas Kedokteran,Semester 3,Perempuan,4.1,3,4,0,0.5,1,3,1,1,0,2,Risiko Sedang
-RESP-208,Fakultas Kedokteran,Semester 5,Perempuan,3.0,2,2,0,4.0,0,3,3,1,2,0,Risiko Sedang
-RESP-209,Fakultas Teknik,Semester 1,Perempuan,6.7,2,3,0,4.0,0,0,1,1,1,0,Risiko Sedang
-RESP-210,Fakultas Kedokteran,Semester 3,Perempuan,5.3,3,3,15,4.0,1,3,1,2,1,2,Risiko Sedang
-RESP-211,Fakultas Teknik,Semester 1,Perempuan,4.8,2,4,15,4.0,2,1,2,2,1,1,Risiko Tinggi
-RESP-212,Fakultas Lainnya,Semester 1,Laki-laki,6.9,3,4,30,3.0,2,1,1,1,0,2,Risiko Sedang
-RESP-213,Fakultas Teknik,Semester 1,Laki-laki,4.5,3,4,30,4.0,1,0,1,2,3,0,Risiko Tinggi
-RESP-214,Fakultas Teknik,Semester 1,Laki-laki,7.2,3,4,30,3.0,2,1,0,0,0,0,Risiko Rendah
-RESP-215,Fakultas Kedokteran,Semester 3,Perempuan,5.7,3,3,60,4.0,0,3,2,2,2,0,Risiko Sedang
-RESP-216,Fakultas Teknik,Semester 1,Perempuan,5.9,3,4,15,4.0,3,2,3,0,3,2,Risiko Tinggi
-RESP-217,Fakultas Kedokteran,Semester 5,Perempuan,5.6,3,4,15,4.0,2,2,3,2,1,2,Risiko Sedang
-RESP-218,Fakultas Teknik,Semester 3,Laki-laki,5.2,3,3,30,4.0,0,2,2,3,3,1,Risiko Tinggi
-RESP-219,Fakultas Teknik,Semester 1,Laki-laki,8.9,1,5,15,1.0,0,1,2,1,1,0,Risiko Sedang
-RESP-220,Fakultas Teknik,Semester 1,Perempuan,5.4,4,4,15,3.0,3,1,1,0,1,3,Risiko Sedang
-RESP-221,Fakultas Kedokteran,Semester 3,Perempuan,6.0,3,3,30,3.0,0,3,2,2,0,0,Risiko Sedang
-RESP-222,Fakultas Keguruan dan Ilmu Pendidikan,Semester 3,Perempuan,6.6,3,5,0,2.0,1,1,1,2,2,1,Risiko Sedang
-RESP-223,Fakultas Kedokteran,Semester 3,Perempuan,4.9,3,5,30,3.0,0,3,1,2,2,0,Risiko Tinggi
-RESP-224,Fakultas Kedokteran,Semester 3,Perempuan,4.0,2,4,15,4.0,0,3,0,2,2,0,Risiko Tinggi
-RESP-225,Fakultas Kedokteran,Semester 7,Laki-laki,5.5,2,2,30,4.0,2,1,3,2,3,1,Risiko Tinggi
-RESP-226,Fakultas Teknik,Semester 1,Laki-laki,3.8,2,3,60,4.0,0,2,2,1,2,0,Risiko Sedang
-RESP-227,Fakultas MIPA,Semester 3,Laki-laki,7.0,3,5,15,2.0,1,1,3,3,1,1,Risiko Sedang
-RESP-228,Fakultas Kedokteran,Semester 3,Perempuan,3.9,3,3,15,4.0,0,3,1,3,3,0,Risiko Tinggi
-RESP-229,Fakultas Kedokteran,Semester 5,Perempuan,4.7,3,4,15,1.0,0,3,2,2,1,0,Risiko Sedang
-RESP-230,Fakultas MIPA,Semester 3,Perempuan,3.7,3,3,45,1.0,1,1,1,1,1,2,Risiko Sedang
-RESP-231,Fakultas Kedokteran,Semester 5,Laki-laki,4.3,3,4,15,1.0,1,3,2,1,2,1,Risiko Sedang
-RESP-232,Fakultas MIPA,Semester 3,Laki-laki,6.9,3,5,15,2.0,1,1,3,3,1,1,Risiko Sedang
-RESP-233,Fakultas Ekonomi dan Bisnis,Semester 3,Laki-laki,7.8,3,4,15,3.0,0,2,2,1,2,0,Risiko Sedang
-RESP-234,Fakultas Kedokteran,Semester 3,Perempuan,6.0,5,3,15,3.0,0,3,2,1,1,0,Risiko Rendah
-RESP-235,Fakultas MIPA,Semester 3,Perempuan,3.6,3,3,30,2.0,2,2,1,1,2,0,Risiko Sedang
-RESP-236,Fakultas MIPA,Semester 3,Perempuan,3.5,3,4,15,4.0,1,2,2,2,3,2,Risiko Tinggi
-RESP-237,Fakultas Kedokteran,Semester 3,Perempuan,4.9,4,3,45,4.0,0,3,2,2,0,1,Risiko Sedang
-RESP-238,Fakultas Ekonomi dan Bisnis,Semester 3,Perempuan,6.9,4,4,15,1.0,1,1,2,1,1,1,Risiko Rendah
-RESP-239,Fakultas MIPA,Semester 3,Perempuan,5.1,3,2,15,3.0,1,1,3,1,1,0,Risiko Rendah
-RESP-240,Fakultas Kedokteran,Semester 5,Laki-laki,3.5,2,5,45,0.5,1,2,0,2,2,1,Risiko Tinggi
-RESP-241,Fakultas Teknik,Semester 1,Laki-laki,6.2,1,5,15,4.0,0,1,1,2,1,0,Risiko Sedang
-RESP-242,Fakultas Teknik,Semester 1,Laki-laki,6.4,3,3,0,0.5,0,1,1,0,0,0,Risiko Rendah
-RESP-243,Fakultas Kedokteran,Semester 3,Perempuan,6.5,3,4,60,4.0,0,3,1,3,1,1,Risiko Sedang
-RESP-244,Fakultas Teknik,Semester 1,Perempuan,4.7,3,4,30,4.0,2,2,3,0,3,2,Risiko Tinggi
-RESP-245,Fakultas Teknik,Semester 1,Perempuan,9.1,3,5,45,1.0,1,2,2,3,1,0,Risiko Sedang
-RESP-246,Fakultas Kedokteran,Semester 3,Perempuan,3.0,3,5,15,4.0,2,3,2,3,0,3,Risiko Tinggi
-RESP-247,Fakultas Ekonomi dan Bisnis,Semester 3,Perempuan,7.5,4,4,15,3.0,1,1,2,1,1,1,Risiko Rendah
-RESP-248,Fakultas Kedokteran,Semester 5,Laki-laki,3.2,1,5,0,0.5,1,3,0,1,0,2,Risiko Sedang
-RESP-249,Fakultas Teknik,Semester 1,Perempuan,5.3,4,4,15,4.0,3,3,3,0,3,2,Risiko Sedang
-RESP-250,Fakultas Kedokteran,Semester 5,Perempuan,6.3,3,4,0,3.0,2,3,3,2,2,2,Risiko Sedang
-RESP-251,Fakultas Kedokteran,Semester 5,Perempuan,3.4,2,1,0,4.0,0,3,3,2,3,0,Risiko Tinggi
-RESP-252,Fakultas Kedokteran,Semester 7,Laki-laki,6.3,1,3,30,4.0,1,2,3,3,2,0,Risiko Tinggi
-RESP-253,Fakultas Teknik,Semester 1,Laki-laki,7.0,3,3,30,0.5,2,2,2,0,2,1,Risiko Rendah
-RESP-254,Fakultas Teknik,Semester 1,Laki-laki,7.0,4,4,15,4.0,0,1,1,1,2,0,Risiko Rendah
-RESP-255,Fakultas Keguruan dan Ilmu Pendidikan,Semester 1,Perempuan,5.8,1,4,15,4.0,1,2,1,3,1,0,Risiko Tinggi
-RESP-256,Fakultas Kedokteran,Semester 1,Perempuan,7.1,3,4,15,1.0,1,3,2,3,3,0,Risiko Tinggi
-RESP-257,Fakultas Teknik,Semester 3,Perempuan,4.2,1,4,15,1.0,3,0,3,2,0,2,Risiko Tinggi
-RESP-258,Fakultas Teknik,Semester 1,Perempuan,5.4,1,4,0,4.0,1,1,0,0,0,1,Risiko Sedang
-RESP-259,Fakultas Kedokteran,Semester 5,Laki-laki,3.0,1,5,0,0.5,1,3,1,2,1,2,Risiko Tinggi
-RESP-260,Fakultas Teknik,Semester 1,Perempuan,6.4,5,4,30,4.0,0,3,1,1,0,0,Risiko Rendah
-RESP-261,Fakultas Kedokteran,Semester 5,Laki-laki,3.3,2,5,0,0.5,1,3,1,0,1,3,Risiko Sedang
-RESP-262,Fakultas Teknik,Semester 1,Perempuan,4.7,3,4,15,3.0,2,2,3,0,3,2,Risiko Tinggi
-RESP-263,Fakultas Teknik,Semester 1,Laki-laki,4.9,1,3,30,3.0,0,2,2,1,3,0,Risiko Tinggi
-RESP-264,Fakultas Kedokteran,Semester 5,Laki-laki,4.1,3,4,15,1.0,1,3,2,1,2,2,Risiko Sedang
-RESP-265,Fakultas Ekonomi dan Bisnis,Semester 3,Laki-laki,7.2,3,4,15,3.0,1,1,1,1,0,0,Risiko Rendah
-RESP-266,Fakultas Teknik,Semester 1,Laki-laki,4.1,2,5,0,4.0,0,1,2,0,2,1,Risiko Tinggi
-RESP-267,Fakultas Ekonomi dan Bisnis,Semester 3,Laki-laki,6.5,3,5,15,3.0,1,1,2,0,2,0,Risiko Sedang
-RESP-268,Fakultas Kedokteran,Semester 7,Laki-laki,6.1,2,3,15,4.0,2,1,2,2,3,1,Risiko Tinggi
-RESP-269,Fakultas Kedokteran,Semester 3,Perempuan,5.2,3,4,60,4.0,1,3,0,1,1,1,Risiko Sedang
-RESP-270,Fakultas Teknik,Semester 1,Laki-laki,4.1,1,3,0,4.0,0,2,1,2,3,0,Risiko Tinggi
-RESP-271,Fakultas Kedokteran,Semester 7,Perempuan,7.0,5,1,15,4.0,1,0,2,0,0,0,Risiko Rendah
-RESP-272,Fakultas Teknik,Semester 3,Laki-laki,5.8,1,3,0,4.0,1,0,3,2,1,0,Risiko Sedang
-RESP-273,Fakultas Kedokteran,Semester 3,Perempuan,4.9,2,5,15,4.0,0,3,1,1,2,1,Risiko Tinggi
-RESP-274,Fakultas Teknik,Semester 1,Laki-laki,7.3,3,4,0,4.0,0,2,1,2,3,1,Risiko Sedang
-RESP-275,Fakultas Teknik,Semester 1,Perempuan,7.8,4,5,30,4.0,0,2,1,1,0,0,Risiko Rendah
-RESP-276,Fakultas Kedokteran,Semester 7,Laki-laki,5.3,3,3,30,4.0,1,1,3,2,2,1,Risiko Sedang
-RESP-277,Fakultas Kedokteran,Semester 5,Perempuan,5.9,4,3,0,3.0,1,3,3,2,3,2,Risiko Sedang
-RESP-278,Fakultas Ekonomi dan Bisnis,Semester 3,Perempuan,5.3,3,3,15,4.0,0,2,2,3,3,0,Risiko Tinggi
-RESP-279,Fakultas Teknik,Semester 1,Perempuan,4.4,2,4,15,0.5,2,1,2,1,1,1,Risiko Sedang
-RESP-280,Fakultas Kedokteran,Semester 3,Perempuan,3.0,2,3,0,4.0,2,3,2,3,0,2,Risiko Tinggi
-RESP-281,Fakultas Ekonomi dan Bisnis,Semester 3,Laki-laki,5.7,4,3,60,4.0,1,1,1,1,3,0,Risiko Sedang
-RESP-282,Fakultas Teknik,Semester 1,Perempuan,5.6,3,5,30,4.0,3,1,3,1,2,2,Risiko Sedang
-RESP-283,Fakultas Kedokteran,Semester 3,Perempuan,3.0,3,3,0,4.0,1,3,1,2,3,1,Risiko Tinggi
-RESP-284,Fakultas Kedokteran,Semester 3,Perempuan,5.8,3,4,0,4.0,1,3,2,2,1,1,Risiko Sedang
-RESP-285,Fakultas Teknik,Semester 1,Laki-laki,6.9,3,4,30,1.0,1,2,1,1,2,1,Risiko Sedang
-RESP-286,Fakultas Keguruan dan Ilmu Pendidikan,Semester 1,Laki-laki,5.8,4,2,30,1.0,2,1,1,2,1,2,Risiko Rendah
-RESP-287,Fakultas Kedokteran,Semester 3,Perempuan,7.3,3,5,15,3.0,1,3,2,3,2,2,Risiko Sedang
-RESP-288,Fakultas Teknik,Semester 7,Laki-laki,4.7,3,4,15,0.5,3,3,1,2,2,1,Risiko Tinggi
-RESP-289,Fakultas Kedokteran,Semester 3,Perempuan,3.0,2,2,0,4.0,1,3,3,2,3,1,Risiko Tinggi
-RESP-290,Fakultas Kedokteran,Semester 3,Perempuan,4.9,2,3,15,4.0,0,3,2,2,3,0,Risiko Tinggi
-RESP-291,Fakultas Keguruan dan Ilmu Pendidikan,Semester 3,Perempuan,7.1,2,4,15,3.0,2,1,1,1,2,1,Risiko Sedang
-RESP-292,Fakultas Kedokteran,Semester 3,Perempuan,7.9,2,5,0,4.0,1,2,2,2,3,1,Risiko Tinggi
-RESP-293,Fakultas Teknik,Semester 1,Laki-laki,4.8,2,4,15,2.0,1,2,2,2,2,1,Risiko Tinggi
-RESP-294,Fakultas Kedokteran,Semester 3,Perempuan,3.9,4,4,0,4.0,2,3,2,2,1,1,Risiko Sedang
-RESP-295,Fakultas Kedokteran,Semester 3,Perempuan,6.1,3,3,60,4.0,1,3,2,2,1,0,Risiko Sedang
-RESP-296,Fakultas Teknik,Semester 1,Laki-laki,7.0,4,5,15,4.0,0,1,1,1,2,0,Risiko Rendah
-RESP-297,Fakultas Kedokteran,Semester 3,Perempuan,5.3,3,5,15,3.0,0,3,2,2,2,0,Risiko Tinggi
-RESP-298,Fakultas Teknik,Semester 1,Laki-laki,4.7,1,4,15,4.0,0,2,2,1,3,0,Risiko Tinggi
-RESP-299,Fakultas Kedokteran,Semester 3,Perempuan,6.3,3,3,60,3.0,0,3,2,2,2,0,Risiko Sedang
-RESP-300,Fakultas Teknik,Semester 1,Laki-laki,4.5,1,3,15,4.0,0,2,2,1,3,0,Risiko Tinggi
-RESP-301,Fakultas Teknik,Semester 1,Perempuan,5.3,3,5,0,4.0,3,2,3,1,3,2,Risiko Tinggi
-RESP-302,Fakultas Kedokteran,Semester 5,Perempuan,4.7,3,3,0,4.0,1,3,2,2,0,2,Risiko Sedang
-RESP-303,Fakultas Kedokteran,Semester 3,Perempuan,6.3,3,3,60,3.0,1,3,3,2,2,0,Risiko Sedang
-RESP-304,Fakultas Teknik,Semester 1,Laki-laki,3.9,2,3,60,4.0,0,1,2,1,2,0,Risiko Sedang
-RESP-305,Fakultas Teknik,Semester 1,Laki-laki,8.2,3,5,30,1.0,0,1,2,2,0,0,Risiko Sedang
-RESP-306,Fakultas Ekonomi dan Bisnis,Semester 3,Laki-laki,7.0,3,5,15,3.0,0,2,2,2,2,0,Risiko Sedang
-RESP-307,Fakultas Ekonomi dan Bisnis,Semester 3,Perempuan,5.2,3,4,0,3.0,2,2,1,3,3,1,Risiko Tinggi
-RESP-308,Fakultas Teknik,Semester 1,Laki-laki,5.4,2,3,0,4.0,1,1,2,3,3,0,Risiko Tinggi
-RESP-309,Fakultas Kedokteran,Semester 5,Laki-laki,4.8,4,5,15,1.0,1,3,2,1,1,2,Risiko Sedang
-RESP-310,Fakultas Kedokteran,Semester 7,Perempuan,7.0,5,1,30,4.0,0,0,2,0,0,1,Risiko Rendah
-RESP-311,Fakultas Kedokteran,Semester 5,Laki-laki,4.5,2,4,0,1.0,1,3,2,1,1,1,Risiko Sedang
-RESP-312,Fakultas Kedokteran,Semester 3,Perempuan,5.2,1,5,30,4.0,0,3,1,1,2,2,Risiko Tinggi
-RESP-313,Fakultas MIPA,Semester 3,Perempuan,3.5,2,3,30,3.0,2,0,1,1,0,1,Risiko Sedang
-RESP-314,Fakultas MIPA,Semester 3,Perempuan,4.4,2,3,30,4.0,0,2,2,0,3,1,Risiko Tinggi
-RESP-315,Fakultas Kedokteran,Semester 5,Laki-laki,4.4,3,4,30,1.0,1,3,2,1,2,1,Risiko Sedang
-RESP-316,Fakultas Kedokteran,Semester 5,Perempuan,6.3,3,4,0,4.0,2,3,3,1,3,2,Risiko Sedang
-RESP-317,Fakultas Kedokteran,Semester 3,Perempuan,3.9,3,4,0,0.5,1,2,1,2,2,2,Risiko Tinggi
-RESP-318,Fakultas Ekonomi dan Bisnis,Semester 3,Laki-laki,6.6,2,5,0,3.0,0,1,2,1,2,0,Risiko Sedang
-RESP-319,Fakultas Teknik,Semester 1,Laki-laki,4.7,1,2,15,4.0,0,2,2,1,2,1,Risiko Sedang
-RESP-320,Fakultas Kedokteran,Semester 5,Laki-laki,3.0,1,5,0,1.0,2,3,0,2,2,2,Risiko Tinggi
-RESP-321,Fakultas Teknik,Semester 1,Laki-laki,5.2,2,4,0,2.0,1,1,2,3,3,0,Risiko Tinggi
-RESP-322,Fakultas Kedokteran,Semester 3,Perempuan,5.7,4,4,30,3.0,0,3,3,3,1,0,Risiko Sedang
-RESP-323,Fakultas Teknik,Semester 1,Perempuan,3.0,1,5,30,4.0,1,1,2,1,3,3,Risiko Tinggi
-RESP-324,Fakultas Teknik,Semester 1,Laki-laki,5.0,2,3,15,0.5,1,1,2,2,2,0,Risiko Tinggi
-RESP-325,Fakultas Kedokteran,Semester 3,Perempuan,4.1,2,2,60,4.0,1,3,2,0,1,1,Risiko Sedang
-RESP-326,Fakultas Lainnya,Semester 1,Laki-laki,7.0,3,4,45,3.0,1,1,2,0,1,1,Risiko Rendah
-RESP-327,Fakultas Ekonomi dan Bisnis,Semester 3,Laki-laki,6.1,4,3,60,4.0,2,1,1,1,3,0,Risiko Sedang
-RESP-328,Fakultas Keguruan dan Ilmu Pendidikan,Semester 1,Perempuan,5.7,3,3,15,2.0,0,3,1,0,0,0,Risiko Sedang
-RESP-329,Fakultas Kedokteran,Semester 3,Perempuan,3.0,1,4,15,4.0,2,2,3,3,0,3,Risiko Tinggi
-RESP-330,Fakultas Lainnya,Semester 3,Perempuan,8.6,4,4,0,3.0,0,3,3,2,0,0,Risiko Rendah
-RESP-331,Fakultas MIPA,Semester 3,Laki-laki,6.6,4,3,60,3.0,1,0,1,1,1,0,Risiko Rendah
-RESP-332,Fakultas Teknik,Semester 1,Laki-laki,7.2,4,1,30,4.0,1,1,1,2,1,1,Risiko Rendah
-RESP-333,Fakultas Keguruan dan Ilmu Pendidikan,Semester 3,Perempuan,7.2,3,5,0,3.0,2,2,2,1,2,2,Risiko Sedang
-RESP-334,Fakultas Teknik,Semester 3,Laki-laki,5.2,1,5,0,4.0,0,3,3,3,3,3,Risiko Tinggi
-RESP-335,Fakultas Kedokteran,Semester 3,Perempuan,5.9,4,3,60,3.0,0,3,3,1,1,0,Risiko Rendah
-RESP-336,Fakultas Teknik,Semester 1,Laki-laki,8.2,3,5,30,1.0,1,1,1,2,1,0,Risiko Sedang
-RESP-337,Fakultas Teknik,Semester 1,Perempuan,6.1,1,5,30,4.0,1,2,3,0,0,0,Risiko Sedang
-RESP-338,Fakultas Kedokteran,Semester 3,Perempuan,8.4,2,5,0,4.0,1,3,2,2,2,2,Risiko Sedang
-RESP-339,Fakultas Kedokteran,Semester 3,Perempuan,5.7,2,5,15,3.0,0,3,1,1,2,0,Risiko Tinggi
-RESP-340,Fakultas Teknik,Semester 1,Perempuan,4.9,2,5,0,3.0,2,1,1,0,1,2,Risiko Sedang
-RESP-341,Fakultas Ekonomi dan Bisnis,Semester 3,Perempuan,7.8,3,4,30,2.0,1,1,1,1,1,1,Risiko Rendah
-RESP-342,Fakultas Ekonomi dan Bisnis,Semester 3,Perempuan,5.6,3,5,0,4.0,1,3,2,2,3,2,Risiko Tinggi
-RESP-343,Fakultas Teknik,Semester 1,Perempuan,4.5,2,4,15,0.5,2,0,3,2,3,1,Risiko Tinggi
-RESP-344,Fakultas Ekonomi dan Bisnis,Semester 3,Perempuan,5.7,4,5,15,4.0,1,2,0,2,2,1,Risiko Sedang
-RESP-345,Fakultas Kedokteran,Semester 3,Laki-laki,4.0,2,5,30,4.0,2,3,3,2,1,1,Risiko Tinggi
-RESP-346,Fakultas Lainnya,Semester 3,Perempuan,5.9,4,2,0,4.0,2,1,1,2,3,0,Risiko Sedang
-RESP-347,Fakultas Kedokteran,Semester 3,Perempuan,3.0,3,2,15,4.0,0,3,2,3,3,1,Risiko Tinggi
-RESP-348,Fakultas Teknik,Semester 1,Perempuan,5.6,3,5,0,4.0,0,1,2,1,0,1,Risiko Sedang
-RESP-349,Fakultas Teknik,Semester 3,Laki-laki,5.1,3,3,15,4.0,0,1,2,3,2,0,Risiko Tinggi
-RESP-350,Fakultas Kedokteran,Semester 5,Laki-laki,4.4,3,3,15,1.0,1,3,1,1,2,2,Risiko Sedang
-RESP-351,Fakultas Kedokteran,Semester 3,Perempuan,3.0,3,2,0,4.0,1,3,2,3,3,1,Risiko Tinggi
-RESP-352,Fakultas Keguruan dan Ilmu Pendidikan,Semester 1,Perempuan,7.3,3,4,15,4.0,1,2,0,1,0,0,Risiko Rendah
-RESP-353,Fakultas Kedokteran,Semester 5,Laki-laki,3.2,2,5,15,4.0,0,2,3,3,2,3,Risiko Tinggi
-RESP-354,Fakultas MIPA,Semester 3,Perempuan,4.5,2,3,30,1.0,1,2,1,1,1,2,Risiko Sedang
-RESP-355,Fakultas Ekonomi dan Bisnis,Semester 3,Laki-laki,6.4,4,3,60,4.0,1,1,1,1,3,0,Risiko Sedang
-RESP-356,Fakultas Ekonomi dan Bisnis,Semester 3,Perempuan,7.2,4,3,15,3.0,2,1,2,0,2,1,Risiko Rendah
-RESP-357,Fakultas MIPA,Semester 3,Perempuan,6.6,3,2,30,3.0,1,1,2,1,2,2,Risiko Rendah
-RESP-358,Fakultas Ekonomi dan Bisnis,Semester 3,Perempuan,5.5,3,5,0,3.0,1,2,1,3,1,1,Risiko Tinggi
-RESP-359,Fakultas Keguruan dan Ilmu Pendidikan,Semester 1,Laki-laki,5.3,4,1,30,1.0,2,2,1,1,0,2,Risiko Rendah
-RESP-360,Fakultas Teknik,Semester 1,Laki-laki,4.5,2,5,0,0.5,0,1,2,3,2,0,Risiko Tinggi
-RESP-361,Fakultas Kedokteran,Semester 5,Perempuan,4.6,4,3,0,4.0,1,3,2,1,0,2,Risiko Rendah
-RESP-362,Fakultas Kedokteran,Semester 3,Perempuan,5.0,2,5,15,1.0,1,3,0,2,0,1,Risiko Tinggi
-RESP-363,Fakultas Teknik,Semester 1,Perempuan,5.6,2,3,15,4.0,0,0,1,1,2,1,Risiko Sedang
-RESP-364,Fakultas Teknik,Semester 1,Perempuan,5.1,2,4,0,4.0,1,1,1,0,1,1,Risiko Sedang
-RESP-365,Fakultas Kedokteran,Semester 7,Laki-laki,4.9,2,3,45,4.0,1,1,3,2,3,1,Risiko Tinggi
-RESP-366,Fakultas Teknik,Semester 3,Perempuan,6.6,3,3,15,2.0,2,2,2,0,1,0,Risiko Rendah
-RESP-367,Fakultas Ekonomi dan Bisnis,Semester 3,Laki-laki,7.7,5,2,15,4.0,1,3,1,1,1,1,Risiko Rendah
-RESP-368,Fakultas Lainnya,Semester 1,Laki-laki,6.6,3,4,30,3.0,2,1,1,0,1,0,Risiko Sedang
-RESP-369,Fakultas Teknik,Semester 1,Laki-laki,8.7,3,5,30,1.0,0,1,2,3,0,0,Risiko Sedang
-RESP-370,Fakultas Kedokteran,Semester 5,Perempuan,3.0,2,1,15,4.0,0,2,3,2,3,0,Risiko Tinggi
-RESP-371,Fakultas Kedokteran,Semester 3,Perempuan,5.1,2,4,15,4.0,1,3,1,3,1,1,Risiko Tinggi
-RESP-372,Fakultas Teknik,Semester 1,Perempuan,6.5,1,4,45,4.0,1,2,2,1,0,0,Risiko Sedang
-RESP-373,Fakultas MIPA,Semester 3,Perempuan,3.9,2,3,45,4.0,0,3,3,2,2,0,Risiko Tinggi
-RESP-374,Fakultas Teknik,Semester 1,Perempuan,4.3,1,4,15,0.5,1,1,2,1,2,1,Risiko Tinggi
-RESP-375,Fakultas Ekonomi dan Bisnis,Semester 3,Perempuan,7.3,3,4,15,3.0,1,0,2,2,1,2,Risiko Sedang
-RESP-376,Fakultas Teknik,Semester 1,Laki-laki,5.3,3,4,45,4.0,0,3,3,3,2,3,Risiko Tinggi
-RESP-377,Fakultas Kedokteran,Semester 3,Perempuan,4.9,4,3,30,3.0,0,3,2,2,0,0,Risiko Sedang
-RESP-378,Fakultas Ekonomi dan Bisnis,Semester 3,Perempuan,4.2,3,4,0,3.0,0,2,1,3,3,0,Risiko Tinggi
-RESP-379,Fakultas Teknik,Semester 1,Laki-laki,6.2,2,3,0,3.0,1,1,1,1,2,1,Risiko Sedang
-RESP-380,Fakultas Kedokteran,Semester 3,Perempuan,5.1,4,3,15,4.0,2,3,2,2,1,2,Risiko Sedang
-RESP-381,Fakultas Kedokteran,Semester 3,Perempuan,6.2,1,5,30,1.0,1,3,1,1,0,2,Risiko Sedang
-RESP-382,Fakultas MIPA,Semester 3,Perempuan,3.5,1,4,15,4.0,1,2,3,0,3,2,Risiko Tinggi
-RESP-383,Fakultas Lainnya,Semester 3,Perempuan,8.0,4,4,15,4.0,0,3,3,1,1,0,Risiko Rendah
-RESP-384,Fakultas Kedokteran,Semester 5,Laki-laki,4.1,1,4,45,0.5,1,2,1,2,1,1,Risiko Tinggi
-RESP-385,Fakultas Kedokteran,Semester 3,Perempuan,5.8,1,5,15,2.0,2,3,1,1,0,1,Risiko Sedang
-RESP-386,Fakultas Lainnya,Semester 3,Perempuan,4.8,3,3,60,3.0,0,0,3,3,0,0,Risiko Sedang
-RESP-387,Fakultas Teknik,Semester 1,Laki-laki,7.0,1,4,0,3.0,0,1,1,3,2,1,Risiko Tinggi
-RESP-388,Fakultas Teknik,Semester 3,Laki-laki,5.4,1,3,0,4.0,0,0,3,2,1,0,Risiko Sedang
-RESP-389,Fakultas Kedokteran,Semester 3,Perempuan,3.7,3,3,15,4.0,0,3,1,2,3,0,Risiko Tinggi
-RESP-390,Fakultas Teknik,Semester 1,Perempuan,5.0,2,4,0,2.0,1,1,2,2,0,1,Risiko Tinggi
-RESP-391,Fakultas Teknik,Semester 1,Laki-laki,5.3,1,4,0,3.0,1,1,2,2,3,1,Risiko Tinggi
-RESP-392,Fakultas Lainnya,Semester 3,Perempuan,5.1,2,5,0,1.0,1,2,2,3,1,2,Risiko Tinggi
-RESP-393,Fakultas Teknik,Semester 1,Perempuan,3.0,2,5,45,4.0,2,1,3,1,2,3,Risiko Tinggi
-RESP-394,Fakultas Kedokteran,Semester 3,Perempuan,3.0,2,3,15,4.0,2,3,2,3,0,3,Risiko Tinggi
-RESP-395,Fakultas Teknik,Semester 1,Laki-laki,4.6,3,5,30,4.0,0,3,3,2,3,2,Risiko Tinggi
-RESP-396,Fakultas Kedokteran,Semester 3,Perempuan,5.5,3,1,15,2.0,0,3,3,2,2,3,Risiko Sedang
-RESP-397,Fakultas Ekonomi dan Bisnis,Semester 3,Laki-laki,7.2,3,5,0,3.0,0,0,1,1,2,0,Risiko Sedang
-RESP-398,Fakultas Kedokteran,Semester 5,Laki-laki,3.0,1,5,0,0.5,2,2,2,2,1,2,Risiko Tinggi
-RESP-399,Fakultas Lainnya,Semester 3,Perempuan,8.0,4,4,15,3.0,1,2,3,1,1,1,Risiko Rendah
-RESP-400,Fakultas Kedokteran,Semester 5,Perempuan,5.8,3,3,0,1.0,0,3,2,2,2,0,Risiko Sedang
-RESP-401,Fakultas Kedokteran,Semester 5,Laki-laki,3.0,1,5,0,0.5,1,2,1,2,1,2,Risiko Tinggi
-RESP-402,Fakultas MIPA,Semester 3,Perempuan,3.8,2,2,15,4.0,0,3,2,2,2,0,Risiko Sedang
-RESP-403,Fakultas Teknik,Semester 1,Laki-laki,4.9,2,5,0,4.0,0,0,1,1,2,0,Risiko Tinggi
-RESP-404,Fakultas Keguruan dan Ilmu Pendidikan,Semester 1,Perempuan,5.6,4,2,30,2.0,1,2,1,2,0,1,Risiko Rendah
-RESP-405,Fakultas Kedokteran,Semester 5,Perempuan,3.0,3,2,15,4.0,0,3,3,2,3,0,Risiko Sedang
-RESP-406,Fakultas Keguruan dan Ilmu Pendidikan,Semester 1,Perempuan,5.9,1,4,15,4.0,2,1,1,2,1,0,Risiko Tinggi
-RESP-407,Fakultas Lainnya,Semester 3,Perempuan,5.0,2,4,0,1.0,2,3,3,3,2,3,Risiko Tinggi
-RESP-408,Fakultas Lainnya,Semester 3,Perempuan,7.8,3,4,15,2.0,0,2,3,1,1,0,Risiko Rendah
-RESP-409,Fakultas Lainnya,Semester 3,Perempuan,5.5,3,5,0,1.0,0,2,3,3,3,3,Risiko Tinggi
-RESP-410,Fakultas Keguruan dan Ilmu Pendidikan,Semester 1,Laki-laki,5.8,3,2,30,1.0,3,2,1,1,1,2,Risiko Rendah
-RESP-411,Fakultas Kedokteran,Semester 5,Perempuan,5.7,3,4,0,2.0,0,3,2,2,1,0,Risiko Sedang
-RESP-412,Fakultas Kedokteran,Semester 5,Perempuan,3.0,2,2,15,4.0,1,3,3,2,3,0,Risiko Tinggi
-RESP-413,Fakultas Kedokteran,Semester 5,Laki-laki,3.4,3,4,15,2.0,1,3,2,2,3,0,Risiko Tinggi
-RESP-414,Fakultas Teknik,Semester 1,Perempuan,6.0,3,4,0,3.0,1,0,2,1,0,1,Risiko Sedang
-RESP-415,Fakultas Teknik,Semester 1,Perempuan,3.7,1,3,15,1.0,3,1,2,1,3,3,Risiko Tinggi
-RESP-416,Fakultas Keguruan dan Ilmu Pendidikan,Semester 1,Perempuan,7.7,4,4,15,4.0,0,2,1,1,1,0,Risiko Rendah
-RESP-417,Fakultas Kedokteran,Semester 5,Perempuan,3.1,2,3,15,3.0,0,2,3,2,3,0,Risiko Tinggi
-RESP-418,Fakultas Kedokteran,Semester 1,Perempuan,6.7,3,3,15,1.0,3,3,2,3,3,0,Risiko Tinggi
-RESP-419,Fakultas Kedokteran,Semester 3,Perempuan,3.0,3,4,0,1.0,1,3,1,2,1,2,Risiko Sedang
-RESP-420,Fakultas Lainnya,Semester 1,Laki-laki,6.5,3,4,30,3.0,2,1,2,0,2,2,Risiko Sedang
-RESP-421,Fakultas Teknik,Semester 1,Perempuan,7.3,3,4,30,2.0,1,1,2,3,0,0,Risiko Sedang
-RESP-422,Fakultas Teknik,Semester 1,Perempuan,7.5,4,5,15,4.0,0,2,1,2,0,0,Risiko Rendah
-RESP-423,Fakultas Teknik,Semester 1,Laki-laki,8.6,2,5,15,1.0,0,1,2,2,1,0,Risiko Sedang
-RESP-424,Fakultas Kedokteran,Semester 3,Perempuan,8.2,3,5,0,4.0,0,3,2,3,3,2,Risiko Tinggi
-RESP-425,Fakultas Kedokteran,Semester 3,Perempuan,5.0,2,5,30,2.0,1,3,1,1,0,1,Risiko Sedang
-RESP-426,Fakultas MIPA,Semester 3,Laki-laki,7.5,5,3,45,3.0,2,0,2,1,2,0,Risiko Rendah
-RESP-427,Fakultas Teknik,Semester 1,Perempuan,5.7,1,5,0,3.0,1,1,0,0,2,2,Risiko Tinggi
-RESP-428,Fakultas MIPA,Semester 3,Perempuan,5.1,3,2,15,2.0,1,1,3,0,1,0,Risiko Rendah
-RESP-429,Fakultas Kedokteran,Semester 3,Laki-laki,4.2,1,5,15,4.0,0,3,2,2,1,1,Risiko Tinggi
-RESP-430,Fakultas Kedokteran,Semester 5,Laki-laki,3.6,1,5,0,0.5,1,3,1,1,1,2,Risiko Sedang
-RESP-431,Fakultas Keguruan dan Ilmu Pendidikan,Semester 1,Perempuan,6.3,1,4,0,3.0,1,2,1,2,1,0,Risiko Sedang
-RESP-432,Fakultas Teknik,Semester 1,Laki-laki,8.2,4,5,15,4.0,0,2,0,1,2,0,Risiko Rendah
-RESP-433,Fakultas Kedokteran,Semester 3,Perempuan,5.0,1,2,15,2.0,2,2,3,2,1,3,Risiko Sedang
-RESP-434,Fakultas Lainnya,Semester 3,Perempuan,5.2,2,5,0,1.0,0,3,3,3,3,3,Risiko Tinggi
-RESP-435,Fakultas Teknik,Semester 1,Laki-laki,6.8,3,3,45,1.0,1,2,1,0,2,1,Risiko Sedang
-RESP-436,Fakultas Teknik,Semester 1,Perempuan,5.3,1,4,0,3.0,1,1,1,2,0,1,Risiko Tinggi
-RESP-437,Fakultas Kedokteran,Semester 7,Perempuan,8.0,5,1,15,3.0,1,0,3,0,0,0,Risiko Rendah
-RESP-438,Fakultas Ekonomi dan Bisnis,Semester 3,Perempuan,5.4,3,3,15,3.0,1,1,1,2,3,1,Risiko Tinggi
-RESP-439,Fakultas Teknik,Semester 1,Laki-laki,6.0,3,2,0,0.5,0,1,2,1,1,0,Risiko Rendah
-RESP-440,Fakultas MIPA,Semester 3,Laki-laki,7.6,4,3,60,3.0,1,0,2,1,2,0,Risiko Rendah
-RESP-441,Fakultas Kedokteran,Semester 5,Laki-laki,5.0,1,4,30,1.0,0,2,0,2,3,1,Risiko Tinggi
-RESP-442,Fakultas Ekonomi dan Bisnis,Semester 3,Laki-laki,4.4,1,3,0,4.0,3,2,0,2,0,2,Risiko Sedang
-RESP-443,Fakultas Teknik,Semester 1,Perempuan,7.3,2,5,30,3.0,0,2,3,2,1,0,Risiko Sedang
-RESP-444,Fakultas MIPA,Semester 3,Perempuan,4.0,1,3,0,3.0,0,3,2,1,3,2,Risiko Tinggi
-RESP-445,Fakultas MIPA,Semester 3,Laki-laki,7.1,5,3,60,4.0,1,1,2,2,2,0,Risiko Rendah
-RESP-446,Fakultas Keguruan dan Ilmu Pendidikan,Semester 3,Perempuan,6.9,3,5,0,3.0,2,2,2,2,3,1,Risiko Tinggi
-RESP-447,Fakultas Teknik,Semester 1,Laki-laki,6.3,3,3,45,1.0,1,2,2,1,1,1,Risiko Rendah
-RESP-448,Fakultas Teknik,Semester 1,Laki-laki,7.8,4,5,15,3.0,0,2,1,1,2,0,Risiko Rendah
-RESP-449,Fakultas Kedokteran,Semester 7,Laki-laki,5.0,2,3,30,4.0,0,1,3,2,3,2,Risiko Tinggi
-RESP-450,Fakultas Kedokteran,Semester 5,Perempuan,4.7,2,2,0,4.0,1,3,2,1,0,2,Risiko Sedang
-RESP-451,Fakultas Kedokteran,Semester 3,Perempuan,3.1,2,3,60,3.0,2,3,1,0,3,0,Risiko Tinggi
-RESP-452,Fakultas Teknik,Semester 3,Perempuan,5.6,3,5,15,4.0,1,1,2,3,1,3,Risiko Tinggi
-RESP-453,Fakultas Kedokteran,Semester 3,Perempuan,6.2,2,5,15,4.0,1,3,1,1,2,1,Risiko Sedang
-RESP-454,Fakultas MIPA,Semester 3,Laki-laki,6.4,4,3,60,3.0,1,0,2,2,2,0,Risiko Sedang
-RESP-455,Fakultas Kedokteran,Semester 5,Perempuan,6.0,3,4,0,3.0,3,3,2,3,2,2,Risiko Tinggi
-RESP-456,Fakultas Kedokteran,Semester 5,Perempuan,5.8,3,5,15,1.0,1,3,2,2,3,1,Risiko Tinggi
-RESP-457,Fakultas Kedokteran,Semester 5,Laki-laki,4.4,3,4,15,1.0,0,3,2,1,2,1,Risiko Sedang
-RESP-458,Fakultas Lainnya,Semester 3,Perempuan,8.4,4,5,0,3.0,0,2,3,1,2,0,Risiko Rendah
-RESP-459,Fakultas Kedokteran,Semester 3,Perempuan,4.9,3,4,0,1.0,1,2,1,2,1,2,Risiko Sedang
-RESP-460,Fakultas Teknik,Semester 3,Perempuan,4.9,3,3,0,1.0,1,1,1,1,1,1,Risiko Sedang
-RESP-461,Fakultas Kedokteran,Semester 5,Laki-laki,4.4,3,4,15,1.0,1,3,2,2,2,1,Risiko Tinggi
-RESP-462,Fakultas Teknik,Semester 1,Laki-laki,6.6,3,2,0,4.0,2,2,2,2,3,1,Risiko Sedang
-RESP-463,Fakultas Ekonomi dan Bisnis,Semester 3,Laki-laki,6.2,4,4,60,4.0,1,1,1,1,2,0,Risiko Sedang
-RESP-464,Fakultas Teknik,Semester 1,Perempuan,3.0,1,5,30,4.0,2,1,1,1,3,3,Risiko Tinggi
-RESP-465,Fakultas Ekonomi dan Bisnis,Semester 3,Perempuan,7.4,4,4,15,2.0,1,2,2,1,0,1,Risiko Rendah
-RESP-466,Fakultas Kedokteran,Semester 3,Perempuan,5.6,3,5,60,4.0,2,2,1,1,2,1,Risiko Sedang
-RESP-467,Fakultas Keguruan dan Ilmu Pendidikan,Semester 1,Perempuan,7.1,4,3,15,4.0,0,2,0,1,2,0,Risiko Rendah
-RESP-468,Fakultas Teknik,Semester 1,Perempuan,7.1,3,5,30,1.0,1,2,1,3,1,0,Risiko Sedang
-RESP-469,Fakultas Kedokteran,Semester 5,Laki-laki,3.0,2,4,0,1.0,2,2,1,1,1,3,Risiko Sedang
-RESP-470,Fakultas Teknik,Semester 1,Perempuan,8.7,4,5,30,2.0,1,2,2,3,1,0,Risiko Sedang
-RESP-471,Fakultas Ekonomi dan Bisnis,Semester 3,Laki-laki,6.0,4,2,60,4.0,1,1,1,0,2,0,Risiko Rendah
-RESP-472,Fakultas Kedokteran,Semester 3,Perempuan,5.3,1,5,15,2.0,1,3,1,1,0,1,Risiko Sedang
-RESP-473,Fakultas Kedokteran,Semester 5,Perempuan,3.2,2,3,15,3.0,0,3,2,3,3,0,Risiko Tinggi
-RESP-474,Fakultas Kesehatan Masyarakat,Semester 3,Laki-laki,4.2,4,3,0,3.0,2,1,1,2,1,0,Risiko Sedang
-RESP-475,Fakultas Teknik,Semester 1,Laki-laki,5.2,2,4,15,2.0,1,2,2,2,3,0,Risiko Tinggi
-RESP-476,Fakultas MIPA,Semester 3,Laki-laki,3.0,1,4,0,4.0,3,3,3,2,3,3,Risiko Tinggi
-RESP-477,Fakultas Lainnya,Semester 3,Perempuan,5.3,4,3,30,4.0,2,1,1,2,2,1,Risiko Sedang
-RESP-478,Fakultas Lainnya,Semester 3,Perempuan,4.6,2,4,0,1.0,1,3,3,3,2,3,Risiko Tinggi
-RESP-479,Fakultas Teknik,Semester 1,Laki-laki,6.9,2,4,0,4.0,0,0,2,2,3,1,Risiko Tinggi
-RESP-480,Fakultas Kedokteran,Semester 5,Perempuan,5.7,3,4,0,1.0,0,3,1,2,1,0,Risiko Sedang
-RESP-481,Fakultas Kedokteran,Semester 5,Laki-laki,3.7,1,4,45,0.5,1,2,2,2,2,1,Risiko Tinggi
-RESP-482,Fakultas Kedokteran,Semester 7,Perempuan,6.9,5,1,15,4.0,1,0,2,0,0,0,Risiko Rendah
-RESP-483,Fakultas Teknik,Semester 1,Laki-laki,6.6,4,2,15,4.0,0,1,1,1,2,0,Risiko Rendah
-RESP-484,Fakultas Teknik,Semester 1,Perempuan,3.4,2,4,15,1.0,1,0,2,1,2,2,Risiko Tinggi
-RESP-485,Fakultas Ekonomi dan Bisnis,Semester 3,Laki-laki,5.9,4,3,60,4.0,1,1,1,1,2,0,Risiko Sedang
-RESP-486,Fakultas Teknik,Semester 1,Laki-laki,3.8,2,5,0,4.0,0,1,2,1,2,1,Risiko Tinggi
-RESP-487,Fakultas Lainnya,Semester 3,Perempuan,8.1,4,4,15,3.0,0,3,3,0,2,0,Risiko Rendah
-RESP-488,Fakultas Teknik,Semester 1,Perempuan,7.6,3,5,45,2.0,1,2,2,3,2,1,Risiko Sedang
-RESP-489,Fakultas Ekonomi dan Bisnis,Semester 3,Laki-laki,4.4,1,3,0,4.0,2,1,0,2,0,2,Risiko Sedang
-RESP-490,Fakultas Kedokteran,Semester 3,Laki-laki,4.4,2,5,30,4.0,0,3,3,3,1,1,Risiko Tinggi
-RESP-491,Fakultas Kedokteran,Semester 1,Perempuan,6.6,3,3,15,2.0,2,3,1,3,2,0,Risiko Sedang
-RESP-492,Fakultas Ekonomi dan Bisnis,Semester 3,Laki-laki,7.3,4,4,15,4.0,1,2,1,1,1,0,Risiko Rendah
-RESP-493,Fakultas Kedokteran,Semester 5,Perempuan,5.3,3,4,0,1.0,0,3,2,3,0,1,Risiko Tinggi
-RESP-494,Fakultas MIPA,Semester 3,Laki-laki,7.5,5,3,45,3.0,0,0,2,1,2,0,Risiko Rendah
-RESP-495,Fakultas Kedokteran,Semester 3,Perempuan,4.8,2,2,15,2.0,2,3,3,2,2,3,Risiko Sedang
-RESP-496,Fakultas MIPA,Semester 3,Laki-laki,7.1,4,3,60,3.0,1,0,2,2,2,0,Risiko Rendah
-RESP-497,Fakultas Ekonomi dan Bisnis,Semester 3,Laki-laki,6.7,4,4,15,3.0,0,0,1,1,0,0,Risiko Rendah
-RESP-498,Fakultas Keguruan dan Ilmu Pendidikan,Semester 1,Perempuan,7.4,4,2,0,4.0,0,2,0,2,2,0,Risiko Rendah
-RESP-499,Fakultas Teknik,Semester 1,Laki-laki,6.2,2,3,0,4.0,1,2,3,3,3,1,Risiko Tinggi
-RESP-500,Fakultas Kedokteran,Semester 3,Perempuan,4.8,5,4,30,4.0,0,3,2,2,1,0,Risiko Sedang
+RESP-095,Fakultas Teknik,Semester 3,Perempuan,6.0,2,4,15,3.0,1,3,3,3,2,2,Risiko Tinggi
+RESP-096,Fakultas Kedokteran,Semester 1,Laki-laki,5.8,2,4,0,4.0,0,1,1,3,2,0,Risiko Tinggi
+RESP-097,Fakultas Lainnya,Semester 1,Perempuan,5.0,3,4,15,4.0,0,1,3,2,1,0,Risiko Sedang
+RESP-098,Fakultas Kedokteran,Semester 1,Laki-laki,5.0,3,1,60,4.0,1,2,3,1,0,1,Risiko Rendah
+RESP-099,Fakultas Kedokteran,Semester 1,Perempuan,5.5,4,3,15,4.0,0,2,1,0,1,0,Risiko Rendah
+RESP-100,Fakultas Kesehatan Masyarakat,Semester 1,Perempuan,4.0,3,3,30,4.0,1,1,2,1,2,1,Risiko Sedang
+RESP-101,Fakultas Teknik,Semester 3,Laki-laki,6.0,2,4,15,2.0,1,0,2,1,1,1,Risiko Sedang
+RESP-102,Fakultas Teknik,Semester 3,Laki-laki,5.0,1,4,45,3.0,2,0,2,1,1,2,Risiko Sedang
+RESP-103,Fakultas Teknik,Semester 3,Perempuan,5.0,2,1,15,2.0,2,0,3,3,3,2,Risiko Tinggi
+RESP-104,Fakultas Teknik,Semester 3,Laki-laki,6.0,3,4,45,4.0,1,1,2,1,2,1,Risiko Sedang
+RESP-105,Fakultas Teknik,Semester 3,Laki-laki,4.0,2,5,0,4.0,2,2,3,3,0,3,Risiko Tinggi
+RESP-106,Fakultas Teknik,Semester 3,Laki-laki,12.0,2,4,15,2.0,3,2,1,1,1,2,Risiko Sedang
+RESP-107,Fakultas Teknik,Semester 3,Laki-laki,7.0,3,2,15,2.0,0,1,2,1,0,0,Risiko Rendah
+RESP-108,Fakultas Teknik,Semester 3,Laki-laki,5.5,3,4,15,2.0,1,2,1,2,3,0,Risiko Tinggi
+RESP-109,Fakultas Teknik,Semester 3,Perempuan,7.0,5,3,15,2.0,3,2,2,2,2,1,Risiko Rendah
+RESP-110,Fakultas Teknik,Semester 3,Perempuan,5.5,1,5,15,4.0,1,1,3,2,2,0,Risiko Tinggi
+RESP-111,Fakultas Teknik,Semester 3,Perempuan,5.0,2,5,15,3.0,1,3,3,3,3,1,Risiko Tinggi
+RESP-112,Fakultas Teknik,Semester 3,Laki-laki,5.0,2,4,15,3.0,1,2,3,1,0,2,Risiko Sedang
+RESP-113,Fakultas Kesehatan Masyarakat,Semester 1,Perempuan,6.5,2,4,15,0.5,1,2,2,3,1,2,Risiko Tinggi
+RESP-114,Fakultas Teknik,Semester 3,Laki-laki,6.0,3,5,30,4.0,0,2,0,3,1,0,Risiko Sedang
+RESP-115,Fakultas Teknik,Semester 3,Perempuan,5.0,2,4,15,4.0,0,3,3,1,0,2,Risiko Sedang
+RESP-116,Fakultas Teknik,Semester 3,Laki-laki,7.0,4,3,15,0.5,3,2,1,1,1,3,Risiko Rendah
+RESP-117,Fakultas Teknik,Semester 3,Perempuan,5.0,1,5,0,4.0,0,2,3,3,2,0,Risiko Tinggi
+RESP-118,Fakultas Teknik,Semester 3,Laki-laki,6.0,3,5,45,4.0,1,2,2,2,1,2,Risiko Sedang
+RESP-119,Fakultas Teknik,Semester 3,Perempuan,5.0,2,4,15,1.0,0,0,3,1,1,1,Risiko Sedang
+RESP-120,Fakultas Teknik,Semester 3,Laki-laki,1.3,5,1,60,4.0,0,3,3,1,0,0,Risiko Rendah
+RESP-121,Fakultas Teknik,Semester 3,Perempuan,5.0,1,4,15,4.0,0,3,3,3,3,0,Risiko Tinggi
+RESP-122,Fakultas Keguruan dan Ilmu Pendidikan,Semester 3,Laki-laki,6.0,3,5,15,0.5,0,1,0,1,0,0,Risiko Sedang
+RESP-123,Fakultas Kedokteran,Semester 1,Perempuan,4.0,2,5,15,2.0,2,2,3,2,3,3,Risiko Tinggi
+RESP-124,Fakultas Kedokteran,Semester 1,Perempuan,5.0,3,4,45,1.0,1,2,3,2,2,2,Risiko Tinggi
+RESP-125,Fakultas Teknik,Semester 3,Perempuan,5.0,2,5,0,4.0,0,1,3,1,1,1,Risiko Sedang
+RESP-126,Fakultas Teknik,Semester 3,Laki-laki,3.3,1,3,15,4.0,0,1,2,2,1,1,Risiko Sedang
+RESP-127,Fakultas Ekonomi dan Bisnis,Semester 3,Laki-laki,7.0,4,3,60,1.0,0,1,1,1,0,1,Risiko Rendah
+RESP-128,Fakultas Ekonomi dan Bisnis,Semester 3,Laki-laki,5.0,2,2,0,0.5,2,1,1,1,2,1,Risiko Sedang
+RESP-129,Fakultas Ekonomi dan Bisnis,Semester 3,Perempuan,6.0,4,3,0,0.5,1,1,0,0,1,1,Risiko Rendah
+RESP-130,Fakultas Ekonomi dan Bisnis,Semester 1,Perempuan,7.0,5,1,0,0.5,1,2,1,1,1,1,Risiko Rendah
+RESP-131,Fakultas Ekonomi dan Bisnis,Semester 5,Laki-laki,5.0,3,4,0,1.0,2,1,2,2,1,2,Risiko Sedang
+RESP-132,Fakultas Ekonomi dan Bisnis,Semester 3,Perempuan,7.0,3,2,15,4.0,3,2,2,2,1,0,Risiko Rendah
+RESP-133,Fakultas Ekonomi dan Bisnis,Semester 3,Perempuan,6.0,3,2,0,0.5,1,1,1,2,2,1,Risiko Sedang
+RESP-134,Fakultas Ekonomi dan Bisnis,Semester 3,Perempuan,7.0,5,3,30,1.0,1,1,1,1,0,0,Risiko Rendah
+RESP-135,Fakultas Ekonomi dan Bisnis,Semester 3,Perempuan,6.5,3,3,15,1.0,0,1,3,1,1,0,Risiko Rendah
+RESP-136,Fakultas Ekonomi dan Bisnis,Semester 3,Perempuan,6.0,3,3,0,1.0,1,1,0,3,0,1,Risiko Sedang
+RESP-137,Fakultas Ekonomi dan Bisnis,Semester 3,Perempuan,4.3,2,3,15,4.0,2,1,2,1,2,3,Risiko Sedang
+RESP-138,Fakultas Lainnya,Semester 3,Perempuan,5.5,3,2,15,4.0,0,1,1,1,2,0,Risiko Sedang
+RESP-139,Fakultas Ekonomi dan Bisnis,Semester 3,Perempuan,5.5,1,3,0,0.5,1,1,2,2,1,1,Risiko Sedang
+RESP-140,Fakultas Ekonomi dan Bisnis,Semester 3,Perempuan,4.5,3,4,15,4.0,1,1,2,1,0,0,Risiko Sedang
+RESP-141,Fakultas Ekonomi dan Bisnis,Semester 3,Perempuan,7.0,1,3,0,2.0,0,1,1,1,1,0,Risiko Rendah
+RESP-142,Fakultas Keguruan dan Ilmu Pendidikan,Semester 5,Laki-laki,5.5,3,4,0,2.0,1,1,0,1,0,1,Risiko Sedang
+RESP-143,Fakultas Keguruan dan Ilmu Pendidikan,Semester 5,Perempuan,6.0,1,5,30,4.0,0,1,2,2,2,0,Risiko Tinggi
+RESP-144,Fakultas Keguruan dan Ilmu Pendidikan,Semester 5,Perempuan,5.0,4,4,0,2.0,1,2,1,0,0,1,Risiko Sedang
+RESP-145,Fakultas Ekonomi dan Bisnis,Semester 3,Perempuan,8.0,3,3,60,4.0,0,2,1,2,2,1,Risiko Sedang
+RESP-146,Fakultas Ekonomi dan Bisnis,Semester 3,Laki-laki,7.8,3,3,15,3.0,1,2,2,1,2,1,Risiko Rendah
+RESP-147,Fakultas Teknik,Semester 3,Perempuan,5.4,3,4,15,2.0,1,1,2,1,1,2,Risiko Sedang
+RESP-148,Fakultas Teknik,Semester 1,Laki-laki,6.1,3,3,30,1.0,1,2,1,0,2,1,Risiko Sedang
+RESP-149,Fakultas Teknik,Semester 1,Perempuan,4.3,1,2,30,2.0,3,0,2,2,2,3,Risiko Sedang
+RESP-150,Fakultas Teknik,Semester 1,Laki-laki,7.1,4,5,15,4.0,0,2,0,1,1,0,Risiko Rendah
+RESP-151,Fakultas Ekonomi dan Bisnis,Semester 3,Laki-laki,6.2,4,4,15,4.0,1,2,1,2,2,0,Risiko Sedang
+RESP-152,Fakultas Kedokteran,Semester 3,Perempuan,4.8,2,3,60,4.0,1,3,1,1,1,0,Risiko Sedang
+RESP-153,Fakultas Kedokteran,Semester 3,Perempuan,5.4,3,3,30,3.0,0,3,2,2,1,0,Risiko Sedang
+RESP-154,Fakultas Keguruan dan Ilmu Pendidikan,Semester 1,Laki-laki,5.6,3,2,30,1.0,2,2,1,1,2,2,Risiko Sedang
+RESP-155,Fakultas Teknik,Semester 1,Laki-laki,7.0,3,3,45,2.0,1,1,0,0,0,0,Risiko Rendah
+RESP-156,Fakultas MIPA,Semester 3,Laki-laki,7.0,3,5,15,2.0,2,1,3,3,2,1,Risiko Sedang
+RESP-157,Fakultas Ekonomi dan Bisnis,Semester 3,Perempuan,4.4,2,4,15,4.0,1,1,2,1,0,0,Risiko Sedang
+RESP-158,Fakultas Teknik,Semester 3,Perempuan,4.4,2,4,15,4.0,0,3,3,1,0,2,Risiko Sedang
+RESP-159,Fakultas Teknik,Semester 3,Laki-laki,5.4,1,3,0,4.0,1,0,3,1,1,0,Risiko Sedang
+RESP-160,Fakultas Keguruan dan Ilmu Pendidikan,Semester 5,Laki-laki,5.3,3,4,15,1.0,0,1,0,1,0,0,Risiko Sedang
+RESP-161,Fakultas Teknik,Semester 1,Perempuan,3.8,1,3,15,1.0,3,2,2,3,1,2,Risiko Tinggi
+RESP-162,Fakultas Teknik,Semester 3,Perempuan,7.0,5,4,15,2.0,3,2,1,2,2,0,Risiko Sedang
+RESP-163,Fakultas Teknik,Semester 3,Laki-laki,3.0,4,1,60,4.0,0,3,3,1,0,0,Risiko Rendah
+RESP-164,Fakultas Kedokteran,Semester 3,Perempuan,4.7,3,4,45,4.0,1,3,1,1,2,1,Risiko Sedang
+RESP-165,Fakultas Teknik,Semester 1,Laki-laki,3.8,1,3,60,4.0,0,1,2,1,2,0,Risiko Sedang
+RESP-166,Fakultas Teknik,Semester 3,Laki-laki,10.0,2,4,0,2.0,3,2,2,1,1,2,Risiko Sedang
+RESP-167,Fakultas Kedokteran,Semester 3,Perempuan,3.4,2,3,60,4.0,1,3,1,1,1,1,Risiko Sedang
+RESP-168,Fakultas Teknik,Semester 1,Laki-laki,6.7,4,2,15,4.0,0,1,1,1,1,0,Risiko Rendah
+RESP-169,Fakultas Ekonomi dan Bisnis,Semester 3,Perempuan,4.2,2,4,15,3.0,1,1,3,1,2,2,Risiko Tinggi
+RESP-170,Fakultas MIPA,Semester 3,Perempuan,4.3,2,4,15,4.0,1,1,3,2,3,3,Risiko Tinggi
+RESP-171,Fakultas Kesehatan Masyarakat,Semester 1,Perempuan,3.0,3,2,15,3.0,1,1,2,2,2,1,Risiko Sedang
+RESP-172,Fakultas Teknik,Semester 3,Perempuan,5.9,1,1,0,2.0,2,0,2,3,3,2,Risiko Tinggi
+RESP-173,Fakultas Teknik,Semester 1,Laki-laki,6.9,3,3,15,1.0,0,2,1,1,3,0,Risiko Sedang
+RESP-174,Fakultas Teknik,Semester 1,Laki-laki,5.8,2,5,30,2.0,1,1,3,3,2,0,Risiko Tinggi
+RESP-175,Fakultas Ekonomi dan Bisnis,Semester 3,Perempuan,4.7,3,2,15,3.0,0,2,1,2,3,0,Risiko Sedang
+RESP-176,Fakultas Teknik,Semester 3,Laki-laki,5.5,2,5,30,4.0,0,2,0,3,1,0,Risiko Tinggi
+RESP-177,Fakultas Teknik,Semester 1,Laki-laki,3.2,2,3,60,4.0,0,1,2,1,1,0,Risiko Sedang
+RESP-178,Fakultas Ekonomi dan Bisnis,Semester 3,Perempuan,4.8,3,2,15,3.0,0,2,1,3,3,0,Risiko Tinggi
+RESP-179,Fakultas Ekonomi dan Bisnis,Semester 3,Perempuan,3.8,2,3,15,4.0,2,0,2,1,2,3,Risiko Sedang
+RESP-180,Fakultas Teknik,Semester 3,Perempuan,5.4,2,1,15,2.0,2,0,2,3,3,3,Risiko Tinggi
+RESP-181,Fakultas Teknik,Semester 1,Laki-laki,5.1,2,5,0,0.5,1,1,2,2,2,0,Risiko Tinggi
+RESP-182,Fakultas MIPA,Semester 3,Laki-laki,6.5,3,5,15,2.0,1,1,3,3,1,0,Risiko Sedang
+RESP-183,Fakultas Ekonomi dan Bisnis,Semester 3,Perempuan,7.2,3,3,60,4.0,1,2,0,3,1,2,Risiko Sedang
+RESP-184,Fakultas Ekonomi dan Bisnis,Semester 3,Perempuan,6.1,2,2,0,0.5,1,1,1,1,2,2,Risiko Sedang
+RESP-185,Fakultas Teknik,Semester 3,Laki-laki,4.1,2,5,0,4.0,2,2,3,3,1,2,Risiko Tinggi
+RESP-186,Fakultas Kedokteran,Semester 3,Perempuan,3.0,4,3,0,4.0,1,2,2,3,3,1,Risiko Tinggi
+RESP-187,Fakultas Teknik,Semester 3,Perempuan,4.6,1,4,15,3.0,0,3,3,3,3,1,Risiko Tinggi
+RESP-188,Fakultas Teknik,Semester 1,Laki-laki,8.8,2,5,15,1.0,0,2,2,2,1,1,Risiko Sedang
+RESP-189,Fakultas Teknik,Semester 1,Laki-laki,8.7,1,5,0,2.0,0,1,1,2,2,0,Risiko Sedang
+RESP-190,Fakultas Kedokteran,Semester 3,Perempuan,5.9,4,3,60,3.0,0,3,2,2,2,0,Risiko Sedang
+RESP-191,Fakultas Kedokteran,Semester 1,Perempuan,5.7,3,3,15,1.0,2,3,2,2,2,0,Risiko Sedang
+RESP-192,Fakultas Teknik,Semester 3,Perempuan,5.6,3,3,30,1.0,1,2,2,1,1,2,Risiko Sedang
+RESP-193,Fakultas Teknik,Semester 3,Perempuan,5.0,2,4,15,2.0,1,0,3,0,0,0,Risiko Sedang
+RESP-194,Fakultas Kedokteran,Semester 3,Perempuan,4.0,1,3,60,4.0,1,3,1,1,2,0,Risiko Sedang
+RESP-195,Fakultas Ekonomi dan Bisnis,Semester 3,Laki-laki,7.2,3,4,0,3.0,0,2,2,1,3,0,Risiko Sedang
+RESP-196,Fakultas Kesehatan Masyarakat,Semester 1,Perempuan,7.2,2,4,15,0.5,1,3,2,3,0,2,Risiko Sedang
+RESP-197,Fakultas Kedokteran,Semester 3,Perempuan,3.0,3,2,0,4.0,0,3,3,3,3,1,Risiko Tinggi
+RESP-198,Fakultas Teknik,Semester 1,Laki-laki,5.4,3,4,30,4.0,2,1,1,2,2,1,Risiko Tinggi
+RESP-199,Fakultas Teknik,Semester 3,Laki-laki,5.9,3,4,45,3.0,1,1,3,1,3,1,Risiko Tinggi
+RESP-200,Fakultas Kedokteran,Semester 1,Laki-laki,5.3,2,5,0,4.0,1,0,1,3,1,0,Risiko Tinggi
+RESP-201,Fakultas Ekonomi dan Bisnis,Semester 3,Laki-laki,7.2,3,5,15,3.0,0,2,2,2,2,0,Risiko Sedang
+RESP-202,Fakultas Ekonomi dan Bisnis,Semester 3,Perempuan,6.3,3,4,15,1.0,0,1,3,1,2,0,Risiko Sedang
+RESP-203,Fakultas Lainnya,Semester 1,Perempuan,5.0,3,4,15,4.0,1,1,3,1,0,1,Risiko Sedang
+RESP-204,Fakultas Teknik,Semester 3,Laki-laki,3.2,1,3,15,4.0,0,1,2,2,1,1,Risiko Sedang
+RESP-205,Fakultas Teknik,Semester 1,Perempuan,7.9,3,5,15,4.0,0,2,1,2,0,0,Risiko Sedang
+RESP-206,Fakultas Kedokteran,Semester 5,Laki-laki,3.4,3,4,30,1.0,1,2,2,1,2,1,Risiko Sedang
+RESP-207,Fakultas Teknik,Semester 1,Perempuan,4.0,2,4,30,0.5,0,1,2,0,2,2,Risiko Tinggi
+RESP-208,Fakultas Ekonomi dan Bisnis,Semester 3,Laki-laki,7.7,3,5,30,4.0,1,1,1,0,0,0,Risiko Rendah
+RESP-209,Fakultas Teknik,Semester 1,Laki-laki,7.9,2,3,0,4.0,1,1,1,2,2,0,Risiko Sedang
+RESP-210,Fakultas Teknik,Semester 3,Laki-laki,3.5,2,4,0,4.0,2,2,3,3,1,3,Risiko Tinggi
+RESP-211,Fakultas Teknik,Semester 1,Laki-laki,6.5,4,2,15,4.0,0,1,0,0,1,0,Risiko Rendah
+RESP-212,Fakultas Teknik,Semester 3,Perempuan,7.2,5,4,0,1.0,3,2,2,2,2,0,Risiko Sedang
+RESP-213,Fakultas Kedokteran,Semester 3,Perempuan,4.1,3,3,60,4.0,1,3,1,0,2,0,Risiko Sedang
+RESP-214,Fakultas Ekonomi dan Bisnis,Semester 3,Laki-laki,7.4,3,5,15,3.0,0,1,2,1,2,0,Risiko Sedang
+RESP-215,Fakultas Keguruan dan Ilmu Pendidikan,Semester 3,Laki-laki,6.4,3,5,0,0.5,0,1,0,1,1,0,Risiko Sedang
+RESP-216,Fakultas Teknik,Semester 3,Laki-laki,3.5,1,3,15,4.0,0,1,2,1,1,2,Risiko Sedang
+RESP-217,Fakultas Kedokteran,Semester 7,Laki-laki,5.8,2,3,45,4.0,2,1,3,2,3,0,Risiko Tinggi
+RESP-218,Fakultas Lainnya,Semester 1,Laki-laki,6.5,3,4,30,3.0,2,2,1,0,2,1,Risiko Sedang
+RESP-219,Fakultas Ekonomi dan Bisnis,Semester 3,Perempuan,4.1,3,3,15,3.0,0,2,0,2,2,1,Risiko Sedang
+RESP-220,Fakultas Teknik,Semester 1,Laki-laki,4.6,2,4,45,4.0,0,0,2,1,3,0,Risiko Tinggi
+RESP-221,Fakultas Teknik,Semester 3,Perempuan,4.4,1,5,45,2.0,3,0,3,1,0,2,Risiko Sedang
+RESP-222,Fakultas Teknik,Semester 1,Perempuan,8.1,2,5,30,2.0,1,1,1,3,1,0,Risiko Sedang
+RESP-223,Fakultas Kedokteran,Semester 5,Perempuan,6.4,3,4,0,3.0,2,3,2,1,2,2,Risiko Sedang
+RESP-224,Fakultas Teknik,Semester 1,Laki-laki,5.9,1,2,0,4.0,0,1,3,1,3,0,Risiko Sedang
+RESP-225,Fakultas Teknik,Semester 1,Perempuan,3.0,2,5,30,4.0,1,1,2,1,3,3,Risiko Tinggi
+RESP-226,Fakultas Kedokteran,Semester 3,Perempuan,3.0,3,3,0,4.0,0,3,2,3,3,1,Risiko Tinggi
+RESP-227,Fakultas Kedokteran,Semester 3,Perempuan,3.0,3,1,0,3.0,0,3,1,3,3,1,Risiko Tinggi
+RESP-228,Fakultas Teknik,Semester 3,Laki-laki,4.5,1,4,0,4.0,2,0,2,1,1,0,Risiko Sedang
+RESP-229,Fakultas Teknik,Semester 3,Laki-laki,3.8,2,4,0,4.0,2,2,3,2,0,3,Risiko Tinggi
+RESP-230,Fakultas Kedokteran,Semester 5,Perempuan,5.4,3,3,0,4.0,1,3,2,1,0,2,Risiko Sedang
+RESP-231,Fakultas Teknik,Semester 1,Perempuan,6.9,3,4,45,1.0,1,2,2,3,2,0,Risiko Tinggi
+RESP-232,Fakultas Ekonomi dan Bisnis,Semester 3,Perempuan,4.0,3,4,15,4.0,2,1,1,1,0,0,Risiko Sedang
+RESP-233,Fakultas Ekonomi dan Bisnis,Semester 3,Laki-laki,8.0,3,4,15,3.0,1,1,1,2,1,1,Risiko Sedang
+RESP-234,Fakultas MIPA,Semester 3,Perempuan,5.7,3,5,15,3.0,2,2,3,3,3,0,Risiko Tinggi
+RESP-235,Fakultas Teknik,Semester 3,Laki-laki,5.5,2,5,15,4.0,1,2,3,3,3,3,Risiko Tinggi
+RESP-236,Fakultas Teknik,Semester 3,Laki-laki,3.0,4,2,60,3.0,0,3,3,1,0,0,Risiko Rendah
+RESP-237,Fakultas Teknik,Semester 3,Perempuan,7.3,5,3,30,3.0,3,1,3,3,3,2,Risiko Sedang
+RESP-238,Fakultas Ekonomi dan Bisnis,Semester 5,Laki-laki,5.3,3,3,0,1.0,3,1,1,2,1,2,Risiko Sedang
+RESP-239,Fakultas Teknik,Semester 3,Perempuan,5.0,1,4,15,2.0,1,3,3,2,3,1,Risiko Tinggi
+RESP-240,Fakultas Teknik,Semester 1,Laki-laki,6.3,3,2,0,0.5,0,1,1,2,1,0,Risiko Rendah
+RESP-241,Fakultas Teknik,Semester 3,Perempuan,5.5,1,5,15,4.0,1,1,2,2,2,1,Risiko Tinggi
+RESP-242,Fakultas Teknik,Semester 3,Laki-laki,3.7,3,5,0,4.0,2,3,3,3,0,3,Risiko Tinggi
+RESP-243,Fakultas Keguruan dan Ilmu Pendidikan,Semester 3,Perempuan,7.4,3,5,0,3.0,2,1,2,1,2,1,Risiko Sedang
+RESP-244,Fakultas Ekonomi dan Bisnis,Semester 3,Laki-laki,5.5,4,3,60,3.0,1,1,1,1,2,0,Risiko Sedang
+RESP-245,Fakultas MIPA,Semester 3,Perempuan,5.7,2,1,15,2.0,2,2,2,1,2,1,Risiko Sedang
+RESP-246,Fakultas Teknik,Semester 1,Laki-laki,5.7,1,5,0,4.0,0,1,1,2,1,0,Risiko Tinggi
+RESP-247,Fakultas Kesehatan Masyarakat,Semester 1,Perempuan,4.6,3,3,30,4.0,0,0,2,1,2,0,Risiko Sedang
+RESP-248,Fakultas Teknik,Semester 1,Perempuan,4.9,3,4,30,4.0,2,2,3,0,3,2,Risiko Tinggi
+RESP-249,Fakultas Teknik,Semester 1,Laki-laki,6.1,3,3,30,1.0,2,2,1,0,2,1,Risiko Sedang
+RESP-250,Fakultas Kedokteran,Semester 3,Perempuan,5.3,3,3,45,3.0,1,3,2,1,2,1,Risiko Sedang
+RESP-251,Fakultas Ekonomi dan Bisnis,Semester 3,Perempuan,6.0,3,1,0,0.5,0,1,1,2,2,1,Risiko Sedang
+RESP-252,Fakultas Teknik,Semester 1,Laki-laki,6.4,3,2,0,0.5,0,1,1,2,0,0,Risiko Rendah
+RESP-253,Fakultas Teknik,Semester 1,Perempuan,5.4,2,5,30,4.0,1,2,1,1,1,0,Risiko Sedang
+RESP-254,Fakultas Kesehatan Masyarakat,Semester 3,Laki-laki,5.0,4,3,0,4.0,1,2,0,2,2,0,Risiko Sedang
+RESP-255,Fakultas Teknik,Semester 3,Laki-laki,10.0,2,4,15,2.0,3,3,1,0,0,2,Risiko Sedang
+RESP-256,Fakultas Ekonomi dan Bisnis,Semester 3,Perempuan,7.3,4,2,15,4.0,3,2,2,2,1,0,Risiko Rendah
+RESP-257,Fakultas Teknik,Semester 3,Perempuan,6.9,5,3,15,2.0,3,2,2,3,2,1,Risiko Sedang
+RESP-258,Fakultas Teknik,Semester 3,Perempuan,5.2,1,5,0,4.0,0,1,3,2,2,0,Risiko Tinggi
+RESP-259,Fakultas Kedokteran,Semester 5,Perempuan,4.8,2,3,30,3.0,1,3,2,3,0,3,Risiko Tinggi
+RESP-260,Fakultas Keguruan dan Ilmu Pendidikan,Semester 5,Laki-laki,5.8,3,4,0,2.0,1,1,0,2,0,1,Risiko Sedang
+RESP-261,Fakultas Teknik,Semester 3,Laki-laki,4.8,3,5,0,4.0,1,3,3,3,0,2,Risiko Tinggi
+RESP-262,Fakultas Ekonomi dan Bisnis,Semester 3,Perempuan,5.5,3,3,0,0.5,1,1,0,0,1,1,Risiko Sedang
+RESP-263,Fakultas Ekonomi dan Bisnis,Semester 3,Perempuan,6.2,3,3,0,1.0,1,1,1,2,1,1,Risiko Sedang
+RESP-264,Fakultas Teknik,Semester 1,Laki-laki,4.6,2,4,15,2.0,1,1,2,2,3,0,Risiko Tinggi
+RESP-265,Fakultas Kedokteran,Semester 5,Perempuan,3.7,3,2,15,4.0,0,2,3,2,3,0,Risiko Sedang
+RESP-266,Fakultas Kedokteran,Semester 5,Perempuan,5.8,3,5,15,2.0,1,3,2,2,1,2,Risiko Sedang
+RESP-267,Fakultas Kedokteran,Semester 3,Perempuan,5.9,2,2,0,3.0,1,3,2,2,2,3,Risiko Sedang
+RESP-268,Fakultas Kedokteran,Semester 7,Laki-laki,5.6,2,3,30,3.0,0,1,3,2,3,2,Risiko Tinggi
+RESP-269,Fakultas MIPA,Semester 3,Perempuan,4.9,3,5,0,3.0,1,3,3,3,3,0,Risiko Tinggi
+RESP-270,Fakultas Keguruan dan Ilmu Pendidikan,Semester 3,Laki-laki,6.1,2,5,15,0.5,0,2,0,1,0,0,Risiko Sedang
+RESP-271,Fakultas Ekonomi dan Bisnis,Semester 3,Perempuan,7.0,5,3,45,1.0,2,1,0,1,0,0,Risiko Rendah
+RESP-272,Fakultas Kedokteran,Semester 1,Perempuan,7.0,3,3,0,1.0,2,3,2,3,2,0,Risiko Sedang
+RESP-273,Fakultas MIPA,Semester 3,Perempuan,3.1,3,3,30,2.0,2,1,1,1,1,0,Risiko Sedang
+RESP-274,Fakultas Teknik,Semester 3,Laki-laki,4.7,1,3,0,4.0,2,0,3,0,1,0,Risiko Sedang
+RESP-275,Fakultas Teknik,Semester 3,Laki-laki,4.8,3,4,15,3.0,1,2,3,0,0,2,Risiko Sedang
+RESP-276,Fakultas Teknik,Semester 3,Laki-laki,7.6,4,3,15,0.5,3,2,1,1,1,3,Risiko Rendah
+RESP-277,Fakultas Teknik,Semester 3,Laki-laki,5.4,3,5,60,4.0,2,3,2,2,1,2,Risiko Sedang
+RESP-278,Fakultas Kedokteran,Semester 5,Laki-laki,3.7,2,5,15,3.0,2,2,0,2,0,2,Risiko Tinggi
+RESP-279,Fakultas Teknik,Semester 3,Laki-laki,5.5,3,2,15,4.0,0,2,2,2,3,0,Risiko Sedang
+RESP-280,Fakultas Ekonomi dan Bisnis,Semester 3,Perempuan,5.6,4,4,0,2.0,1,1,0,3,1,1,Risiko Sedang
+RESP-281,Fakultas Kedokteran,Semester 3,Laki-laki,4.0,2,4,30,4.0,1,3,2,3,1,1,Risiko Tinggi
+RESP-282,Fakultas Teknik,Semester 1,Perempuan,6.7,2,4,0,3.0,0,1,1,0,2,0,Risiko Sedang
+RESP-283,Fakultas Teknik,Semester 1,Laki-laki,5.6,2,4,15,2.0,1,1,3,1,3,0,Risiko Tinggi
+RESP-284,Fakultas Kedokteran,Semester 5,Laki-laki,4.0,2,4,15,4.0,2,3,0,2,0,2,Risiko Tinggi
+RESP-285,Fakultas Kedokteran,Semester 5,Perempuan,3.0,2,2,15,4.0,1,3,3,3,3,0,Risiko Tinggi
+RESP-286,Fakultas Ekonomi dan Bisnis,Semester 3,Perempuan,8.2,2,3,60,4.0,0,2,1,2,2,1,Risiko Sedang
+RESP-287,Fakultas Teknik,Semester 3,Perempuan,4.3,2,4,15,4.0,1,3,3,3,3,1,Risiko Tinggi
+RESP-288,Fakultas Keguruan dan Ilmu Pendidikan,Semester 3,Laki-laki,6.5,3,5,15,0.5,0,0,1,1,1,0,Risiko Sedang
+RESP-289,Fakultas Teknik,Semester 1,Laki-laki,4.9,2,5,0,4.0,0,1,2,1,2,0,Risiko Tinggi
+RESP-290,Fakultas Teknik,Semester 1,Perempuan,4.8,1,3,30,1.0,3,2,2,2,2,3,Risiko Tinggi
+RESP-291,Fakultas Teknik,Semester 3,Laki-laki,5.5,1,3,15,4.0,0,0,3,1,1,0,Risiko Sedang
+RESP-292,Fakultas Teknik,Semester 3,Laki-laki,5.0,1,3,45,4.0,2,0,2,1,0,3,Risiko Sedang
+RESP-293,Fakultas Kedokteran,Semester 3,Perempuan,5.6,2,2,15,3.0,1,3,3,1,2,3,Risiko Sedang
+RESP-294,Fakultas Teknik,Semester 1,Laki-laki,9.6,3,4,15,1.0,0,1,3,3,1,1,Risiko Sedang
+RESP-295,Fakultas Lainnya,Semester 3,Perempuan,7.0,4,5,15,3.0,0,3,3,1,1,0,Risiko Rendah
+RESP-296,Fakultas Lainnya,Semester 3,Perempuan,6.0,3,2,0,4.0,1,1,1,1,2,0,Risiko Rendah
+RESP-297,Fakultas Kedokteran,Semester 1,Perempuan,4.6,2,5,45,1.0,0,2,3,2,3,1,Risiko Tinggi
+RESP-298,Fakultas Lainnya,Semester 3,Perempuan,5.7,2,3,0,2.0,2,3,3,3,2,3,Risiko Tinggi
+RESP-299,Fakultas MIPA,Semester 3,Laki-laki,6.2,4,5,15,2.0,1,1,3,3,1,1,Risiko Sedang
+RESP-300,Fakultas Teknik,Semester 1,Laki-laki,5.7,2,5,0,0.5,1,1,3,2,2,0,Risiko Tinggi
+RESP-301,Fakultas Teknik,Semester 3,Perempuan,4.7,2,1,15,2.0,3,0,3,2,3,3,Risiko Tinggi
+RESP-302,Fakultas Lainnya,Semester 3,Perempuan,6.4,3,2,15,4.0,1,1,0,2,2,0,Risiko Sedang
+RESP-303,Fakultas Ekonomi dan Bisnis,Semester 3,Perempuan,5.0,2,3,15,4.0,2,0,2,0,3,3,Risiko Tinggi
+RESP-304,Fakultas Kedokteran,Semester 5,Perempuan,6.1,2,4,0,4.0,2,3,2,2,2,3,Risiko Tinggi
+RESP-305,Fakultas Kedokteran,Semester 1,Laki-laki,5.8,2,4,0,4.0,0,1,1,3,3,0,Risiko Tinggi
+RESP-306,Fakultas Kedokteran,Semester 3,Perempuan,5.6,4,2,30,3.0,0,2,1,2,1,0,Risiko Rendah
+RESP-307,Fakultas Lainnya,Semester 3,Perempuan,5.7,3,3,45,3.0,0,1,2,3,1,0,Risiko Sedang
+RESP-308,Fakultas Ekonomi dan Bisnis,Semester 3,Laki-laki,7.4,4,3,30,3.0,1,2,1,2,2,0,Risiko Rendah
+RESP-309,Fakultas Teknik,Semester 3,Laki-laki,5.2,3,4,15,2.0,1,2,0,2,3,0,Risiko Tinggi
+RESP-310,Fakultas Teknik,Semester 1,Perempuan,6.8,5,5,15,4.0,0,2,1,1,0,0,Risiko Rendah
+RESP-311,Fakultas Kedokteran,Semester 5,Perempuan,3.0,2,2,15,4.0,0,3,3,1,3,0,Risiko Sedang
+RESP-312,Fakultas Teknik,Semester 3,Laki-laki,3.0,5,1,60,3.0,0,3,3,2,0,1,Risiko Rendah
+RESP-313,Fakultas Ekonomi dan Bisnis,Semester 3,Laki-laki,4.1,1,2,0,4.0,2,1,1,2,0,2,Risiko Sedang
+RESP-314,Fakultas Kedokteran,Semester 3,Perempuan,5.0,3,4,30,4.0,1,3,2,2,0,1,Risiko Sedang
+RESP-315,Fakultas MIPA,Semester 3,Perempuan,4.0,3,3,30,2.0,1,1,2,1,1,2,Risiko Sedang
+RESP-316,Fakultas Teknik,Semester 3,Laki-laki,5.8,3,4,60,4.0,2,1,2,0,1,0,Risiko Sedang
+RESP-317,Fakultas Lainnya,Semester 3,Perempuan,6.1,3,2,15,4.0,1,1,2,2,2,0,Risiko Sedang
+RESP-318,Fakultas Kedokteran,Semester 5,Laki-laki,4.3,2,4,15,4.0,1,1,3,3,3,3,Risiko Tinggi
+RESP-319,Fakultas Ekonomi dan Bisnis,Semester 3,Perempuan,3.6,2,3,0,4.0,2,0,1,0,2,2,Risiko Sedang
+RESP-320,Fakultas Keguruan dan Ilmu Pendidikan,Semester 1,Perempuan,7.3,4,2,0,4.0,0,2,0,1,1,0,Risiko Rendah
+RESP-321,Fakultas Kedokteran,Semester 1,Perempuan,4.8,2,4,60,1.0,1,1,3,2,2,3,Risiko Tinggi
+RESP-322,Fakultas Teknik,Semester 3,Laki-laki,7.1,3,3,15,0.5,3,2,1,1,1,3,Risiko Rendah
+RESP-323,Fakultas Kedokteran,Semester 3,Perempuan,6.3,3,5,15,4.0,0,3,0,0,2,1,Risiko Sedang
+RESP-324,Fakultas Kedokteran,Semester 3,Laki-laki,4.1,3,5,45,4.0,1,3,2,1,1,2,Risiko Sedang
+RESP-325,Fakultas Teknik,Semester 1,Perempuan,5.3,2,4,0,3.0,1,2,2,2,0,1,Risiko Tinggi
+RESP-326,Fakultas Teknik,Semester 3,Perempuan,5.2,2,5,15,3.0,1,3,3,2,3,0,Risiko Tinggi
+RESP-327,Fakultas Kedokteran,Semester 3,Perempuan,4.9,2,3,60,4.0,0,3,1,1,2,0,Risiko Sedang
+RESP-328,Fakultas Teknik,Semester 1,Perempuan,7.6,4,4,45,4.0,0,2,1,1,0,0,Risiko Rendah
+RESP-329,Fakultas Teknik,Semester 1,Laki-laki,4.7,2,5,0,4.0,0,2,1,2,2,1,Risiko Tinggi
+RESP-330,Fakultas Teknik,Semester 3,Laki-laki,5.9,3,5,30,4.0,0,2,0,3,1,0,Risiko Tinggi
+RESP-331,Fakultas Kedokteran,Semester 7,Perempuan,7.1,5,1,15,4.0,0,0,3,0,0,1,Risiko Rendah
+RESP-332,Fakultas Teknik,Semester 1,Laki-laki,6.3,3,3,30,1.0,0,2,2,2,3,1,Risiko Sedang
+RESP-333,Fakultas Ekonomi dan Bisnis,Semester 3,Perempuan,7.5,3,3,60,4.0,0,2,1,3,2,0,Risiko Sedang
+RESP-334,Fakultas Kedokteran,Semester 5,Perempuan,3.1,2,1,15,4.0,0,2,3,2,3,0,Risiko Tinggi
+RESP-335,Fakultas MIPA,Semester 3,Perempuan,6.2,3,5,15,3.0,0,3,2,3,3,0,Risiko Tinggi
+RESP-336,Fakultas Kedokteran,Semester 3,Perempuan,5.7,3,3,15,4.0,1,2,2,2,1,2,Risiko Sedang
+RESP-337,Fakultas Teknik,Semester 3,Laki-laki,7.8,4,3,0,0.5,3,3,1,0,2,3,Risiko Rendah
+RESP-338,Fakultas Kedokteran,Semester 3,Perempuan,5.2,3,4,15,2.0,0,3,2,3,2,0,Risiko Tinggi
+RESP-339,Fakultas Ekonomi dan Bisnis,Semester 3,Perempuan,5.0,3,3,0,1.0,1,1,1,3,0,2,Risiko Sedang
+RESP-340,Fakultas Teknik,Semester 3,Perempuan,7.4,5,3,30,2.0,3,2,2,2,2,1,Risiko Rendah
+RESP-341,Fakultas Kedokteran,Semester 5,Perempuan,3.0,2,2,30,4.0,0,3,2,2,3,0,Risiko Tinggi
+RESP-342,Fakultas Keguruan dan Ilmu Pendidikan,Semester 3,Laki-laki,6.6,3,5,30,0.5,0,1,0,1,0,0,Risiko Sedang
+RESP-343,Fakultas Kedokteran,Semester 3,Perempuan,3.0,3,3,0,4.0,0,3,2,3,3,0,Risiko Tinggi
+RESP-344,Fakultas Kesehatan Masyarakat,Semester 1,Perempuan,3.8,2,3,30,4.0,1,1,2,1,1,2,Risiko Sedang
+RESP-345,Fakultas Teknik,Semester 1,Laki-laki,7.6,4,5,30,1.0,0,1,1,1,1,0,Risiko Rendah
+RESP-346,Fakultas Teknik,Semester 3,Laki-laki,5.8,2,5,60,4.0,1,2,2,2,2,2,Risiko Tinggi
+RESP-347,Fakultas Teknik,Semester 3,Laki-laki,3.0,5,1,60,4.0,0,3,3,1,0,0,Risiko Rendah
+RESP-348,Fakultas Teknik,Semester 1,Perempuan,6.9,4,4,0,4.0,3,1,2,1,1,2,Risiko Rendah
+RESP-349,Fakultas Teknik,Semester 3,Perempuan,6.0,3,4,15,2.0,2,3,3,2,3,2,Risiko Tinggi
+RESP-350,Fakultas Teknik,Semester 1,Perempuan,3.0,1,5,45,4.0,3,1,2,1,3,3,Risiko Tinggi
+RESP-351,Fakultas Keguruan dan Ilmu Pendidikan,Semester 5,Perempuan,5.6,1,4,30,4.0,0,1,2,3,3,1,Risiko Tinggi
+RESP-352,Fakultas Teknik,Semester 1,Laki-laki,4.7,1,5,0,4.0,0,1,1,1,2,0,Risiko Tinggi
+RESP-353,Fakultas Ekonomi dan Bisnis,Semester 3,Perempuan,6.1,1,3,0,0.5,1,1,2,3,1,1,Risiko Sedang
+RESP-354,Fakultas Kedokteran,Semester 1,Perempuan,4.9,4,4,45,1.0,1,2,3,2,2,2,Risiko Sedang
+RESP-355,Fakultas Ekonomi dan Bisnis,Semester 3,Perempuan,7.1,4,4,15,2.0,1,1,2,0,1,2,Risiko Rendah
+RESP-356,Fakultas Teknik,Semester 1,Laki-laki,5.2,1,3,15,4.0,0,2,2,2,3,0,Risiko Tinggi
+RESP-357,Fakultas Lainnya,Semester 3,Perempuan,5.9,3,2,15,4.0,0,0,0,1,2,0,Risiko Sedang
+RESP-358,Fakultas Teknik,Semester 3,Perempuan,5.1,1,4,30,4.0,0,3,3,2,3,1,Risiko Tinggi
+RESP-359,Fakultas Keguruan dan Ilmu Pendidikan,Semester 1,Perempuan,6.6,1,4,30,3.0,1,2,1,2,1,0,Risiko Sedang
+RESP-360,Fakultas Teknik,Semester 1,Laki-laki,3.1,2,3,60,4.0,1,0,1,1,2,0,Risiko Sedang
+RESP-361,Fakultas Lainnya,Semester 3,Perempuan,5.2,3,4,15,2.0,1,3,3,3,2,2,Risiko Tinggi
+RESP-362,Fakultas Kedokteran,Semester 5,Laki-laki,3.0,1,5,0,0.5,1,3,0,1,1,3,Risiko Sedang
+RESP-363,Fakultas MIPA,Semester 3,Perempuan,4.3,3,4,15,4.0,1,2,2,1,3,1,Risiko Tinggi
+RESP-364,Fakultas Teknik,Semester 3,Perempuan,5.6,2,5,0,4.0,0,1,3,1,2,1,Risiko Tinggi
+RESP-365,Fakultas Kedokteran,Semester 5,Laki-laki,3.6,1,5,45,0.5,1,2,1,2,2,1,Risiko Tinggi
+RESP-366,Fakultas Kedokteran,Semester 1,Laki-laki,5.8,2,4,0,4.0,0,1,1,3,2,1,Risiko Tinggi
+RESP-367,Fakultas Kedokteran,Semester 5,Laki-laki,4.5,3,4,15,0.5,1,3,3,2,2,1,Risiko Tinggi
+RESP-368,Fakultas Keguruan dan Ilmu Pendidikan,Semester 1,Perempuan,6.1,1,5,15,4.0,0,1,1,1,0,0,Risiko Sedang
+RESP-369,Fakultas Ekonomi dan Bisnis,Semester 3,Perempuan,6.7,4,4,15,1.0,2,0,0,2,1,2,Risiko Sedang
+RESP-370,Fakultas Teknik,Semester 3,Laki-laki,10.0,2,4,15,3.0,2,3,1,1,1,2,Risiko Sedang
+RESP-371,Fakultas Ekonomi dan Bisnis,Semester 3,Laki-laki,6.6,4,3,60,1.0,0,1,1,1,0,1,Risiko Rendah
+RESP-372,Fakultas Keguruan dan Ilmu Pendidikan,Semester 3,Perempuan,7.7,2,5,0,3.0,2,2,2,1,3,0,Risiko Sedang
+RESP-373,Fakultas Ekonomi dan Bisnis,Semester 3,Laki-laki,7.5,3,4,15,2.0,2,1,0,1,1,0,Risiko Rendah
+RESP-374,Fakultas Teknik,Semester 3,Perempuan,4.7,2,5,0,4.0,0,0,3,1,1,1,Risiko Sedang
+RESP-375,Fakultas Keguruan dan Ilmu Pendidikan,Semester 1,Perempuan,4.9,4,3,15,2.0,0,3,0,1,0,0,Risiko Rendah
+RESP-376,Fakultas Teknik,Semester 3,Perempuan,4.9,1,4,15,4.0,1,3,2,3,2,1,Risiko Tinggi
+RESP-377,Fakultas Teknik,Semester 1,Laki-laki,4.1,4,3,30,4.0,1,2,1,2,3,0,Risiko Sedang
+RESP-378,Fakultas Kedokteran,Semester 3,Perempuan,4.6,3,4,15,3.0,0,3,2,2,1,0,Risiko Sedang
+RESP-379,Fakultas Teknik,Semester 1,Laki-laki,5.5,1,3,15,4.0,0,3,2,1,3,1,Risiko Tinggi
+RESP-380,Fakultas Teknik,Semester 3,Perempuan,5.2,2,3,15,2.0,1,2,1,1,1,1,Risiko Sedang
+RESP-381,Fakultas Keguruan dan Ilmu Pendidikan,Semester 5,Perempuan,5.7,4,4,0,1.0,1,3,1,0,0,1,Risiko Sedang
+RESP-382,Fakultas Teknik,Semester 1,Laki-laki,5.9,3,2,0,0.5,0,1,1,1,1,0,Risiko Rendah
+RESP-383,Fakultas Keguruan dan Ilmu Pendidikan,Semester 3,Laki-laki,6.0,3,4,15,0.5,1,1,0,2,1,0,Risiko Sedang
+RESP-384,Fakultas Teknik,Semester 1,Perempuan,4.1,2,3,0,0.5,1,1,2,2,3,0,Risiko Tinggi
+RESP-385,Fakultas Kedokteran,Semester 3,Perempuan,5.2,2,5,0,1.0,1,3,1,0,1,0,Risiko Sedang
+RESP-386,Fakultas Ekonomi dan Bisnis,Semester 3,Perempuan,6.8,1,3,15,2.0,0,2,1,2,1,1,Risiko Sedang
+RESP-387,Fakultas MIPA,Semester 3,Perempuan,4.7,4,3,30,1.0,2,1,1,1,2,0,Risiko Sedang
+RESP-388,Fakultas Kedokteran,Semester 1,Perempuan,4.5,3,3,60,2.0,1,2,3,3,2,2,Risiko Tinggi
+RESP-389,Fakultas Ekonomi dan Bisnis,Semester 3,Perempuan,5.5,4,1,0,0.5,1,1,1,2,2,0,Risiko Sedang
+RESP-390,Fakultas Teknik,Semester 7,Laki-laki,4.1,2,5,15,2.0,3,2,2,2,3,1,Risiko Tinggi
+RESP-391,Fakultas Teknik,Semester 1,Perempuan,5.5,2,4,0,3.0,1,0,3,2,0,1,Risiko Tinggi
+RESP-392,Fakultas Kedokteran,Semester 1,Perempuan,5.5,3,3,15,4.0,0,2,1,0,0,0,Risiko Sedang
+RESP-393,Fakultas Teknik,Semester 1,Laki-laki,8.8,3,5,30,1.0,0,1,3,3,0,0,Risiko Sedang
+RESP-394,Fakultas Ekonomi dan Bisnis,Semester 3,Perempuan,6.4,3,3,15,1.0,0,1,2,1,1,0,Risiko Rendah
+RESP-395,Fakultas MIPA,Semester 3,Perempuan,4.2,3,3,45,2.0,1,1,2,1,1,0,Risiko Sedang
+RESP-396,Fakultas Teknik,Semester 1,Perempuan,6.4,2,5,45,4.0,0,2,2,0,0,0,Risiko Sedang
+RESP-397,Fakultas Kedokteran,Semester 5,Perempuan,6.2,4,4,0,4.0,2,3,3,2,2,2,Risiko Sedang
+RESP-398,Fakultas Teknik,Semester 1,Laki-laki,5.6,2,4,0,0.5,2,1,1,2,2,0,Risiko Tinggi
+RESP-399,Fakultas Teknik,Semester 3,Laki-laki,3.0,5,1,60,4.0,0,3,3,1,0,0,Risiko Rendah
+RESP-400,Fakultas Teknik,Semester 3,Laki-laki,6.6,3,4,45,4.0,0,2,2,2,1,2,Risiko Sedang
+RESP-401,Fakultas Keguruan dan Ilmu Pendidikan,Semester 1,Perempuan,5.4,1,4,15,4.0,1,3,1,2,1,0,Risiko Tinggi
+RESP-402,Fakultas Teknik,Semester 3,Laki-laki,10.0,2,4,15,2.0,3,2,1,1,1,2,Risiko Sedang
+RESP-403,Fakultas Teknik,Semester 3,Laki-laki,6.3,3,2,30,2.0,0,1,2,1,0,0,Risiko Rendah
+RESP-404,Fakultas Teknik,Semester 3,Perempuan,5.6,2,4,15,4.0,0,3,2,2,0,2,Risiko Tinggi
+RESP-405,Fakultas Lainnya,Semester 3,Perempuan,6.1,3,2,0,4.0,1,1,1,2,2,1,Risiko Sedang
+RESP-406,Fakultas Keguruan dan Ilmu Pendidikan,Semester 5,Perempuan,4.8,2,5,30,4.0,0,1,2,1,2,0,Risiko Tinggi
+RESP-407,Fakultas Teknik,Semester 1,Laki-laki,4.3,2,4,60,4.0,0,1,3,1,3,0,Risiko Tinggi
+RESP-408,Fakultas Teknik,Semester 3,Perempuan,4.8,1,5,30,0.5,3,0,3,1,0,3,Risiko Sedang
+RESP-409,Fakultas Ekonomi dan Bisnis,Semester 3,Perempuan,6.2,3,4,0,1.0,1,2,0,0,0,1,Risiko Sedang
+RESP-410,Fakultas Keguruan dan Ilmu Pendidikan,Semester 5,Perempuan,4.5,4,5,0,2.0,1,3,1,0,1,1,Risiko Sedang
+RESP-411,Fakultas Lainnya,Semester 1,Perempuan,4.5,4,4,15,4.0,0,0,3,1,1,0,Risiko Sedang
+RESP-412,Fakultas Kedokteran,Semester 3,Laki-laki,4.3,3,5,30,4.0,1,3,3,2,2,1,Risiko Tinggi
+RESP-413,Fakultas Ekonomi dan Bisnis,Semester 3,Laki-laki,5.9,4,3,60,4.0,1,1,1,1,2,0,Risiko Sedang
+RESP-414,Fakultas Kesehatan Masyarakat,Semester 1,Perempuan,3.3,3,3,15,4.0,1,1,2,0,3,1,Risiko Sedang
+RESP-415,Fakultas Lainnya,Semester 3,Perempuan,7.1,2,2,15,4.0,1,1,1,2,2,0,Risiko Sedang
+RESP-416,Fakultas Ekonomi dan Bisnis,Semester 3,Perempuan,5.9,3,4,0,4.0,0,2,1,2,2,0,Risiko Tinggi
+RESP-417,Fakultas Kedokteran,Semester 5,Laki-laki,3.5,2,4,15,4.0,1,2,2,2,3,3,Risiko Tinggi
+RESP-418,Fakultas Kedokteran,Semester 3,Perempuan,3.0,3,2,0,4.0,0,2,2,3,3,0,Risiko Tinggi
+RESP-419,Fakultas Teknik,Semester 3,Laki-laki,10.0,3,5,15,3.0,3,2,1,1,1,2,Risiko Rendah
+RESP-420,Fakultas Teknik,Semester 1,Perempuan,5.9,1,3,15,4.0,0,3,1,0,0,0,Risiko Sedang
+RESP-421,Fakultas Ekonomi dan Bisnis,Semester 3,Laki-laki,8.4,3,2,15,4.0,0,2,2,1,2,2,Risiko Rendah
+RESP-422,Fakultas Teknik,Semester 3,Laki-laki,6.0,3,4,15,2.0,1,1,2,1,1,1,Risiko Sedang
+RESP-423,Fakultas Kedokteran,Semester 5,Laki-laki,3.2,1,5,0,0.5,0,3,1,1,1,2,Risiko Sedang
+RESP-424,Fakultas MIPA,Semester 3,Perempuan,4.0,2,4,15,4.0,0,2,2,1,3,2,Risiko Tinggi
+RESP-425,Fakultas Kedokteran,Semester 1,Perempuan,3.5,2,5,15,1.0,2,2,3,2,3,2,Risiko Tinggi
+RESP-426,Fakultas Teknik,Semester 1,Laki-laki,3.6,2,3,60,4.0,0,1,2,1,2,0,Risiko Sedang
+RESP-427,Fakultas Teknik,Semester 1,Laki-laki,5.1,2,4,0,1.0,0,1,3,2,3,0,Risiko Tinggi
+RESP-428,Fakultas Teknik,Semester 3,Laki-laki,4.5,1,4,30,4.0,2,1,2,1,0,2,Risiko Sedang
+RESP-429,Fakultas Teknik,Semester 1,Laki-laki,4.2,4,2,30,4.0,1,2,1,2,3,0,Risiko Sedang
+RESP-430,Fakultas Teknik,Semester 3,Perempuan,6.3,5,2,30,2.0,3,2,3,2,1,1,Risiko Rendah
+RESP-431,Fakultas Teknik,Semester 1,Laki-laki,7.5,3,5,45,1.0,0,1,1,1,1,0,Risiko Rendah
+RESP-432,Fakultas Kedokteran,Semester 1,Laki-laki,6.0,3,4,0,4.0,0,1,1,3,1,0,Risiko Sedang
+RESP-433,Fakultas Ekonomi dan Bisnis,Semester 3,Perempuan,6.8,5,3,30,1.0,1,1,1,1,0,0,Risiko Rendah
+RESP-434,Fakultas Teknik,Semester 1,Laki-laki,3.5,2,3,45,4.0,0,0,2,1,2,0,Risiko Sedang
+RESP-435,Fakultas Teknik,Semester 1,Laki-laki,5.9,1,5,0,4.0,0,1,2,2,1,0,Risiko Tinggi
+RESP-436,Fakultas Kesehatan Masyarakat,Semester 1,Perempuan,7.2,2,4,0,0.5,1,3,2,3,1,2,Risiko Sedang
+RESP-437,Fakultas Teknik,Semester 3,Laki-laki,5.9,3,3,15,3.0,1,0,2,1,0,1,Risiko Sedang
+RESP-438,Fakultas Teknik,Semester 3,Laki-laki,4.5,1,5,15,4.0,2,1,3,3,0,3,Risiko Tinggi
+RESP-439,Fakultas Teknik,Semester 3,Laki-laki,3.0,5,2,45,4.0,0,3,3,1,0,1,Risiko Rendah
+RESP-440,Fakultas Keguruan dan Ilmu Pendidikan,Semester 1,Laki-laki,5.8,3,2,30,1.0,3,3,2,1,1,2,Risiko Rendah
+RESP-441,Fakultas Teknik,Semester 3,Perempuan,5.6,4,3,15,2.0,0,1,3,0,2,1,Risiko Sedang
+RESP-442,Fakultas Kedokteran,Semester 3,Perempuan,3.0,2,4,15,4.0,1,2,3,3,0,3,Risiko Tinggi
+RESP-443,Fakultas Teknik,Semester 3,Laki-laki,3.0,5,1,60,4.0,0,2,3,1,0,0,Risiko Rendah
+RESP-444,Fakultas Lainnya,Semester 3,Perempuan,5.0,3,3,15,4.0,0,1,2,1,2,0,Risiko Sedang
+RESP-445,Fakultas Lainnya,Semester 1,Perempuan,4.7,4,4,30,4.0,0,1,3,2,1,1,Risiko Sedang
+RESP-446,Fakultas Lainnya,Semester 3,Perempuan,5.1,3,4,45,3.0,0,1,2,2,1,0,Risiko Sedang
+RESP-447,Fakultas Kesehatan Masyarakat,Semester 1,Perempuan,6.6,2,4,15,0.5,1,2,2,3,1,2,Risiko Tinggi
+RESP-448,Fakultas Teknik,Semester 3,Perempuan,5.4,2,4,15,0.5,1,0,3,1,1,1,Risiko Sedang
+RESP-449,Fakultas MIPA,Semester 3,Perempuan,4.1,2,4,15,4.0,1,2,2,1,3,3,Risiko Tinggi
+RESP-450,Fakultas Ekonomi dan Bisnis,Semester 3,Perempuan,7.8,5,3,30,1.0,1,1,0,1,0,0,Risiko Rendah
+RESP-451,Fakultas Teknik,Semester 1,Laki-laki,5.6,2,4,30,3.0,1,1,1,2,3,1,Risiko Tinggi
+RESP-452,Fakultas Teknik,Semester 3,Perempuan,4.9,2,4,15,1.0,0,0,3,1,1,1,Risiko Sedang
+RESP-453,Fakultas Keguruan dan Ilmu Pendidikan,Semester 3,Laki-laki,6.0,2,5,15,1.0,0,2,0,2,0,0,Risiko Sedang
+RESP-454,Fakultas Teknik,Semester 1,Perempuan,5.5,3,5,15,4.0,2,2,3,0,3,2,Risiko Tinggi
+RESP-455,Fakultas Kedokteran,Semester 5,Perempuan,6.1,3,4,0,3.0,3,2,2,2,2,2,Risiko Sedang
+RESP-456,Fakultas MIPA,Semester 3,Perempuan,4.7,4,3,30,2.0,1,1,1,2,2,1,Risiko Sedang
+RESP-457,Fakultas Teknik,Semester 3,Perempuan,4.9,1,4,15,4.0,1,3,3,2,3,0,Risiko Tinggi
+RESP-458,Fakultas Lainnya,Semester 3,Perempuan,6.7,2,2,15,4.0,1,0,1,2,1,0,Risiko Sedang
+RESP-459,Fakultas Teknik,Semester 3,Laki-laki,6.4,2,4,30,4.0,0,2,0,3,2,0,Risiko Tinggi
+RESP-460,Fakultas Kedokteran,Semester 3,Perempuan,5.2,2,4,15,2.0,0,3,2,1,2,1,Risiko Tinggi
+RESP-461,Fakultas Teknik,Semester 1,Perempuan,3.0,1,5,30,4.0,2,1,2,1,2,3,Risiko Tinggi
+RESP-462,Fakultas Teknik,Semester 3,Perempuan,5.9,3,3,15,2.0,1,1,2,0,1,1,Risiko Sedang
+RESP-463,Fakultas Teknik,Semester 3,Laki-laki,3.2,2,5,15,4.0,2,3,3,3,0,3,Risiko Tinggi
+RESP-464,Fakultas Kedokteran,Semester 3,Perempuan,4.4,2,4,60,4.0,0,2,1,1,2,0,Risiko Tinggi
+RESP-465,Fakultas Teknik,Semester 1,Perempuan,5.3,2,4,0,4.0,0,1,1,0,1,0,Risiko Sedang
+RESP-466,Fakultas Teknik,Semester 3,Perempuan,4.3,2,1,15,2.0,2,1,3,2,3,1,Risiko Tinggi
+RESP-467,Fakultas Ekonomi dan Bisnis,Semester 3,Perempuan,5.4,3,3,0,1.0,1,0,0,3,0,1,Risiko Sedang
+RESP-468,Fakultas Kedokteran,Semester 1,Perempuan,5.6,2,4,45,1.0,1,2,3,2,2,2,Risiko Tinggi
+RESP-469,Fakultas Ekonomi dan Bisnis,Semester 3,Perempuan,7.0,3,3,0,0.5,0,1,1,2,2,1,Risiko Sedang
+RESP-470,Fakultas Teknik,Semester 3,Laki-laki,5.6,2,3,15,4.0,1,2,2,0,0,2,Risiko Sedang
+RESP-471,Fakultas Teknik,Semester 1,Perempuan,5.2,3,4,15,4.0,1,2,3,0,3,1,Risiko Tinggi
+RESP-472,Fakultas Ekonomi dan Bisnis,Semester 3,Perempuan,5.5,5,3,0,1.0,1,0,0,0,1,1,Risiko Rendah
+RESP-473,Fakultas Teknik,Semester 3,Perempuan,5.9,3,5,0,4.0,2,2,1,3,1,3,Risiko Tinggi
+RESP-474,Fakultas Teknik,Semester 1,Perempuan,5.4,4,5,15,4.0,2,2,1,1,1,2,Risiko Sedang
+RESP-475,Fakultas Teknik,Semester 3,Laki-laki,5.0,3,3,15,4.0,1,1,2,2,1,0,Risiko Sedang
+RESP-476,Fakultas Keguruan dan Ilmu Pendidikan,Semester 1,Perempuan,6.9,1,4,15,4.0,2,1,1,2,0,0,Risiko Sedang
+RESP-477,Fakultas Teknik,Semester 1,Laki-laki,5.2,1,4,0,0.5,1,1,2,2,1,0,Risiko Tinggi
+RESP-478,Fakultas Teknik,Semester 1,Laki-laki,6.9,3,2,30,4.0,0,1,1,1,1,0,Risiko Rendah
+RESP-479,Fakultas Kesehatan Masyarakat,Semester 1,Perempuan,4.3,3,2,30,4.0,2,1,2,2,2,1,Risiko Sedang
+RESP-480,Fakultas Ekonomi dan Bisnis,Semester 3,Perempuan,5.9,3,3,0,0.5,1,1,1,2,2,1,Risiko Sedang
+RESP-481,Fakultas Teknik,Semester 1,Laki-laki,6.4,3,2,0,0.5,0,1,2,1,0,1,Risiko Rendah
+RESP-482,Fakultas MIPA,Semester 3,Perempuan,5.3,3,2,15,2.0,0,1,2,2,2,1,Risiko Sedang
+RESP-483,Fakultas Kedokteran,Semester 5,Perempuan,3.3,3,2,0,3.0,0,2,3,1,3,0,Risiko Sedang
+RESP-484,Fakultas Ekonomi dan Bisnis,Semester 3,Perempuan,7.5,1,3,0,1.0,0,1,2,1,0,0,Risiko Rendah
+RESP-485,Fakultas Teknik,Semester 1,Laki-laki,5.9,4,3,0,0.5,0,1,1,1,0,0,Risiko Rendah
+RESP-486,Fakultas Kedokteran,Semester 1,Perempuan,6.0,4,3,15,1.0,2,3,2,3,2,0,Risiko Sedang
+RESP-487,Fakultas Teknik,Semester 3,Perempuan,6.1,2,4,30,4.0,2,2,3,3,2,3,Risiko Tinggi
+RESP-488,Fakultas Kedokteran,Semester 3,Perempuan,6.1,1,5,15,4.0,0,3,1,1,2,1,Risiko Sedang
+RESP-489,Fakultas Ekonomi dan Bisnis,Semester 3,Perempuan,7.4,3,3,15,1.0,0,1,2,1,1,0,Risiko Rendah
+RESP-490,Fakultas Ekonomi dan Bisnis,Semester 3,Perempuan,4.5,3,2,15,4.0,0,2,0,3,3,0,Risiko Tinggi
+RESP-491,Fakultas Kedokteran,Semester 3,Perempuan,3.8,2,3,60,4.0,1,3,1,1,2,0,Risiko Sedang
+RESP-492,Fakultas Kedokteran,Semester 1,Perempuan,4.7,4,2,15,4.0,0,1,1,0,1,0,Risiko Rendah
+RESP-493,Fakultas Kedokteran,Semester 5,Laki-laki,4.0,4,5,15,1.0,1,2,1,1,1,2,Risiko Sedang
+RESP-494,Fakultas Teknik,Semester 3,Perempuan,5.4,1,5,15,4.0,1,1,3,2,2,0,Risiko Tinggi
+RESP-495,Fakultas Ekonomi dan Bisnis,Semester 5,Laki-laki,4.8,2,4,0,2.0,2,1,2,2,1,3,Risiko Tinggi
+RESP-496,Fakultas Teknik,Semester 1,Laki-laki,3.9,2,4,0,3.0,0,0,2,1,2,0,Risiko Tinggi
+RESP-497,Fakultas Teknik,Semester 3,Perempuan,5.3,1,5,15,4.0,0,1,3,3,1,0,Risiko Tinggi
+RESP-498,Fakultas Teknik,Semester 1,Laki-laki,8.4,4,4,30,1.0,0,0,1,3,1,0,Risiko Sedang
+RESP-499,Fakultas Teknik,Semester 1,Perempuan,5.0,1,3,45,1.0,3,1,2,2,2,2,Risiko Tinggi
+RESP-500,Fakultas Ekonomi dan Bisnis,Semester 3,Perempuan,5.3,3,4,0,4.0,0,2,2,3,2,1,Risiko Tinggi

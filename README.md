@@ -10,10 +10,11 @@ Sistem skrining dini risiko gangguan tidur mahasiswa Universitas Halu Oleo (UHO)
 
 ## Cara Menjalankan di Lokal
 1. Instal dependensi: `py -m pip install -r requirements.txt`
-2. Latih model: `py train_model.py`
-3. Jalankan aplikasi web: `py -m streamlit run app.py`
+2. Bangkitkan dataset: `py augment_data.py`
+3. Latih model & buat grafik: `py train_model.py`
+4. Jalankan aplikasi web: `py -m streamlit run app.py`
 
 ## Pernyataan Penggunaan AI
 - **Alat yang digunakan:** Gemini (Large Language Model).
-- **Bagian yang dibantu:** Penyusunan skrip Google Apps Script kuesioner, kerangka kode augmentasi data, pelatihan model `scikit-learn`, antarmuka Streamlit, serta penyuntingan struktur penulisan laporan.
-- **Cara verifikasi hasil:** Seluruh kode dijalankan dan diuji langsung secara lokal pada Python 3.14, seluruh metrik evaluasi (akurasi, presisi, recall, F1-score, dan confusion matrix) diverifikasi dari output terminal, serta perhitungan manual *Certainty Factor* dicocokkan dengan keluaran aplikasi.
+- **Bagian yang dibantu:** Penyusunan skrip Google Apps Script kuesioner, kode augmentasi data, pelatihan model `scikit-learn`, antarmuka Streamlit, serta penyuntingan struktur penulisan laporan.
+- **Cara verifikasi hasil:** Seluruh kode dijalankan dan diuji langsung secara lokal, seluruh metrik evaluasi (akurasi, presisi, recall, F1-score, dan confusion matrix) diverifikasi dari output terminal, serta perhitungan manual *Certainty Factor* dicocokkan dengan keluaran aplikasi.
