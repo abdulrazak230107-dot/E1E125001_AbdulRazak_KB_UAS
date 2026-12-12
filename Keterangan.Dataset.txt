@@ -1,0 +1,28 @@
+INFORMASI DATASET SKRINING RISIKO GANGGUAN TIDUR MAHASISWA UHO
+===============================================================
+Penulis : Abdul Razak (E1E125001 - Kelas A)
+Prodi   : Teknik Informatika, Fakultas Teknik, Universitas Halu Oleo
+
+1. Sumber & Komposisi Data
+   - respon_gform_uho.csv    : 146 data primer hasil kuesioner daring mahasiswa aktif UHO di Kendari.
+   - dataset_tidur_uho_500.csv : 500 sampel total hasil perluasan menggunakan metode Empirical
+     Bootstrap Augmentation dengan derau terkontrol (146 data primer + 354 sampel sintetis).
+   - Distribusi Kelas Target : 81 Risiko Rendah (16,2%), 249 Risiko Sedang (49,8%), dan
+     170 Risiko Tinggi (34,0%).
+
+2. Deskripsi Fitur
+   - id_responden    : Kode indeks anonim (RESP-001 s.d. RESP-500).
+   - durasi_tidur    : Rata-rata jam tidur per malam (jam).
+   - kualitas_tidur  : Kualitas tidur subjektif (skala Likert 1-5).
+   - tingkat_stres   : Tingkat stres beban kuliah/tugas (skala Likert 1-5).
+   - aktivitas_fisik : Durasi olahraga/aktivitas fisik harian (menit).
+   - screen_time     : Durasi menatap layar gawai sebelum tidur (jam).
+   - kafein_harian   : Jumlah konsumsi minuman berkafein per hari (gelas).
+   - kuliah_pagi, begadang, kantuk_kelas, sulit_tidur, kafein_sore : Fakta kebiasaan kampus
+     untuk mesin inferensi Forward Chaining & Certainty Factor.
+   - risiko_tidur    : Label kelas target (Risiko Rendah, Risiko Sedang, Risiko Tinggi).
+
+3. Etika & Privasi Data (UU PDP No. 27 Tahun 2022)
+   Seluruh data dikumpulkan secara anonim tanpa mencatat Nama, NIM, NIK, maupun alamat email
+   responden sehingga tidak dapat ditautkan kembali kepada identitas individu mahasiswa.
+   
